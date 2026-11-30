@@ -1,45 +1,41 @@
 {
- "date": "2026-11-27",
- "asOf": "2026-11-27T16:09:06+00:00",
+ "date": "2026-11-30",
+ "asOf": "2026-11-30T16:06:28+00:00",
  "series": {
   "bbb": {
    "id": "BAMLC0A4CBBB",
    "label": "ICE BofA BBB US corporate bond spread (OAS), %",
    "value": 1.22,
-   "date": "2026-11-24",
-   "avg1y": 1.011,
-   "max1y": 1.22,
+   "date": "2026-11-27",
+   "avg1y": 1.013,
+   "max1y": 1.24,
    "min1y": 0.92,
-   "chg30": 0.09,
+   "chg30": 0.15,
    "hist": [],
    "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB"
   },
   "hy": {
    "id": "BAMLH0A0HYM2",
    "label": "ICE BofA US high-yield bond spread (OAS), %",
-   "value": 3.72,
-   "date": "2026-11-24",
-   "avg1y": 2.91,
-   "max1y": 3.76,
+   "value": 3.68,
+   "date": "2026-11-27",
+   "avg1y": 2.918,
+   "max1y": 3.77,
    "min1y": 2.6,
-   "chg30": 0.34,
+   "chg30": 0.54,
    "hist": [],
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
   },
   "t10": {
    "id": "DGS10",
    "label": "10-year US Treasury yield, %",
-   "value": 4.91,
-   "date": "2026-11-24",
-   "avg1y": 4.518,
+   "value": 4.85,
+   "date": "2026-11-25",
+   "avg1y": 4.522,
    "max1y": 5.31,
    "min1y": 3.97,
-   "chg30": -0.09,
+   "chg30": -0.15,
    "hist": [
-    [
-     "2026-06-03",
-     4.49
-    ],
     [
      "2026-06-04",
      4.47
@@ -515,6 +511,10 @@
     [
      "2026-11-24",
      4.91
+    ],
+    [
+     "2026-11-25",
+     4.85
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/DGS10"
@@ -523,59 +523,125 @@
  "stocks": null,
  "events": [
   {
-   "date": "2026-11-27",
-   "kind": "context",
+   "date": "2026-11-30",
+   "kind": "credit",
    "status": "reported",
-   "who": "Adobe, US retailers",
-   "node": "retail",
-   "amountB": 12.9,
-   "title": "Adobe forecast a record $12.9B in US online Black Friday sales, up about 9%, after roughly $7.1B was spent online on Thanksgiving.",
-   "source": "YourNews",
-   "url": "https://yournews.com/2026/11/27/7283859/black-friday-2026-record-12-9-billion-in-online-sales-forecast/"
+   "who": "CoreWeave, Meta",
+   "node": "cloud",
+   "amountB": 4.3,
+   "title": "CoreWeave launched a $4.3B six-year loan backed by GPUs serving Meta, priced at SOFR plus 3.25 with investment-grade ratings expected, and its shares jumped.",
+   "source": "Proactive Investors",
+   "url": "https://www.proactiveinvestors.com/companies/news/1102668/coreweave-launches-4-3-billion-meta-backed-loan-with-investment-grade-rating-expected-1102668.html"
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "kind": "context",
    "status": "closed",
-   "who": "S&P 500, Nasdaq",
-   "node": "bigtech",
-   "amountB": null,
-   "title": "US stocks rose in the shortened Black Friday session, led by chip stocks, as AI worries steadied after a volatile week.",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "stress",
-   "status": "reported",
-   "who": "Nvidia, Dell, Supermicro",
+   "who": "Nvidia",
    "node": "nvidia",
    "amountB": null,
-   "title": "Nvidia reportedly told server makers to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia while it checks compliance with new US export curbs.",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+   "title": "Stock futures rose as AI shares extended their recovery, but Nvidia slipped ahead of Jensen Huang's closed-door and Senate Banking hearings this week.",
+   "source": "Forbes",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"
   },
   {
-   "date": "2026-11-26",
-   "kind": "deal",
-   "status": "closed",
-   "who": "Constellation, LS Power",
-   "node": "power",
-   "amountB": 5,
-   "title": "Constellation completed its $5B sale of 4.4 GW of PJM generating assets to LS Power.",
-   "source": "Rigzone",
-   "url": "https://rigzone.com/news/constellation_completes_5b_sale_of_44gw_pjm_assets_to_ls_power-26-nov-2026-185175-article"
-  },
-  {
-   "date": "2026-11-26",
+   "date": "2026-11-30",
    "kind": "context",
    "status": "closed",
-   "who": "China, EU, USTR",
-   "node": "trade",
+   "who": "Oracle, Anthropic, Nvidia",
+   "node": "bigtech",
    "amountB": null,
-   "title": "China, the EU and other major economies called the newly proposed US Section 301 tariffs unacceptable and signaled possible countermeasures.",
+   "title": "The Nasdaq rose as AI stocks recovered, with Oracle and Anthropic higher, though Wall Street was still headed for a losing November.",
+   "source": "Invezz",
+   "url": "https://invezz.com/news/2026/11/30/nasdaq-rises-as-ai-stocks-recover-but-wall-street-remains-set-for-november-losses/"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "context",
+   "status": "reported",
+   "who": "Tesla, SpaceX",
+   "node": "tesla",
+   "amountB": null,
+   "title": "CLSA upgraded Tesla to buy, betting a SpaceX all-stock merger, which reports say could be agreed around year-end, would pay Tesla holders a premium.",
+   "source": "CNBC",
+   "url": "https://cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "context",
+   "status": "closed",
+   "who": "Adobe, US retailers",
+   "node": "retail",
+   "amountB": 13.1,
+   "title": "Adobe said US shoppers spent a record $13.1B online on Black Friday, up 11.1% from last year and above its forecast.",
+   "source": "The Boston Report",
+   "url": "https://thebostonreport.com/2026/11/29/adobe-black-friday-online-sales-record-13-1-billion-2026"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "grid",
+   "status": "closed",
+   "who": "State governors, Texas TCEQ",
+   "node": "citizens",
+   "amountB": null,
+   "title": "Governors or governors-elect in nine states have promised or ordered pauses on new data centers, including Texas halting data-center permits pending an audit.",
+   "source": "Daily Caller",
+   "url": "https://dailycaller.com/2026/11/29/governors-data-center-pause-moratorium-hinojosa-bottoms-haaland-abbott"
+  },
+  {
+   "amountB": 12.9,
+   "date": "2026-11-27",
+   "kind": "context",
+   "node": "retail",
+   "source": "YourNews",
+   "status": "reported",
+   "title": "Adobe forecast a record $12.9B in US online Black Friday sales, up about 9%, after roughly $7.1B was spent online on Thanksgiving.",
+   "url": "https://yournews.com/2026/11/27/7283859/black-friday-2026-record-12-9-billion-in-online-sales-forecast/",
+   "who": "Adobe, US retailers"
+  },
+  {
+   "amountB": null,
+   "date": "2026-11-27",
+   "kind": "context",
+   "node": "bigtech",
+   "source": "Yahoo Finance",
+   "status": "closed",
+   "title": "US stocks rose in the shortened Black Friday session, led by chip stocks, as AI worries steadied after a volatile week.",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
+   "who": "S&P 500, Nasdaq"
+  },
+  {
+   "amountB": null,
+   "date": "2026-11-26",
+   "kind": "stress",
+   "node": "nvidia",
+   "source": "TechCrunch",
+   "status": "reported",
+   "title": "Nvidia reportedly told server makers to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia while it checks compliance with new US export curbs.",
+   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+   "who": "Nvidia, Dell, Supermicro"
+  },
+  {
+   "amountB": 5,
+   "date": "2026-11-26",
+   "kind": "deal",
+   "node": "power",
+   "source": "Rigzone",
+   "status": "closed",
+   "title": "Constellation completed its $5B sale of 4.4 GW of PJM generating assets to LS Power.",
+   "url": "https://rigzone.com/news/constellation_completes_5b_sale_of_44gw_pjm_assets_to_ls_power-26-nov-2026-185175-article",
+   "who": "Constellation, LS Power"
+  },
+  {
+   "amountB": null,
+   "date": "2026-11-26",
+   "kind": "context",
+   "node": "trade",
    "source": "France 24",
-   "url": "https://france24.com/en/americas/20261126-unacceptable-major-economies-push-back-against-new-us-tariffs"
+   "status": "closed",
+   "title": "China, the EU and other major economies called the newly proposed US Section 301 tariffs unacceptable and signaled possible countermeasures.",
+   "url": "https://france24.com/en/americas/20261126-unacceptable-major-economies-push-back-against-new-us-tariffs",
+   "who": "China, EU, USTR"
   },
   {
    "amountB": null,
@@ -710,150 +776,84 @@
    "who": "SpaceX, Tesla"
   },
   {
+   "amountB": null,
    "date": "2026-11-25",
    "kind": "context",
-   "status": "closed",
-   "who": "SpaceX, FCC",
    "node": "spacex",
-   "amountB": null,
-   "title": "The FCC approved SpaceX's plan for up to one million satellites acting as orbital AI data centers, with first launches not expected until 2027.",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html"
+   "status": "closed",
+   "title": "The FCC approved SpaceX's plan for up to one million satellites acting as orbital AI data centers, with first launches not expected until 2027.",
+   "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
+   "who": "SpaceX, FCC"
   },
   {
+   "amountB": null,
    "date": "2026-11-25",
    "kind": "stress",
-   "status": "closed",
-   "who": "Oracle, CoreWeave, Alphabet, SpaceX",
    "node": "cloud",
-   "amountB": null,
-   "title": "Five-year credit default swap spreads on Oracle, Alphabet, SpaceX and CoreWeave hit record highs, with CoreWeave near 1,300 basis points.",
    "source": "StockAnalysis",
-   "url": "https://stockanalysis.com/news/ai-debt-insurance-costs-hit-records/"
-  },
-  {
-   "date": "2026-11-25",
-   "kind": "grid",
    "status": "closed",
-   "who": "Rapid City, South Dakota",
-   "node": "citizens",
-   "amountB": null,
-   "title": "Rapid City's planning commission rejected a data-center moratorium but advanced strict rules capping water use and banning hyperscale and evaporative-cooled sites.",
-   "source": "GSM Global News",
-   "url": "https://gsmglobalnews.com/article/d20261126-sub6771-rapidcity1.html"
-  },
-  {
-   "amountB": null,
-   "date": "2026-11-24",
-   "kind": "stress",
-   "node": "labs",
-   "source": "CP24",
-   "status": "closed",
-   "title": "Anthropic shares slipped below their $83 IPO price in early trading, down about 5% near $82.78, erasing the gains from the Nov 19 debut.",
-   "url": "https://cp24.com/news/money/2026/11/24/anthropic-breaks-below-us83-ipo-price-as-debut-rally-unravels",
-   "who": "Anthropic"
-  },
-  {
-   "amountB": null,
-   "date": "2026-11-24",
-   "kind": "stress",
-   "node": "chips",
-   "source": "Yahoo Finance",
-   "status": "closed",
-   "title": "Chip stocks fell back a day after their Nvidia-led surge, with the Nasdaq down about 1.8% and the S&P 500 down 1.3% in mid-session trading.",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html",
-   "who": "AMD, Broadcom, TSMC, Nvidia"
-  },
-  {
-   "amountB": null,
-   "date": "2026-11-24",
-   "kind": "context",
-   "node": "chips",
-   "source": "24/7 Wall St.",
-   "status": "closed",
-   "title": "TSMC rose about 14% on Nov 23 to roughly $364, its best day since 2008, after losing about 20% the week before.",
-   "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008",
-   "who": "TSMC"
-  },
-  {
-   "amountB": null,
-   "date": "2026-11-24",
-   "kind": "context",
-   "node": "tesla",
-   "source": "Reuters via Investing.com",
-   "status": "reported",
-   "title": "Tesla and SpaceX have named five directors to special committees handling merger talks, and Tesla's Dec 3 annual meeting agenda has no merger vote, the FT reported.",
-   "url": "https://investing.com/news/stock-market-news/spacex-and-tesla-entrusts-five-directors-for-merger-talks-ft-reports-5047055",
-   "who": "Tesla, SpaceX"
-  },
-  {
-   "amountB": 7.56,
-   "date": "2026-11-24",
-   "kind": "context",
-   "node": "spacex",
-   "source": "Crypto Briefing",
-   "status": "reported",
-   "title": "SpaceX's AI segment brought in about $7.56B in the third quarter, roughly 52% of revenue, mostly from leasing Colossus compute to Anthropic and Google.",
-   "url": "https://cryptobriefing.com/spacex-ai-compute-leases-anthropic-google/",
-   "who": "SpaceX, Anthropic, Google"
+   "title": "Five-year credit default swap spreads on Oracle, Alphabet, SpaceX and CoreWeave hit record highs, with CoreWeave near 1,300 basis points.",
+   "url": "https://stockanalysis.com/news/ai-debt-insurance-costs-hit-records/",
+   "who": "Oracle, CoreWeave, Alphabet, SpaceX"
   }
  ],
  "analysis": {
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "nodes": {
    "nvidia": {
-    "tone": 30,
-    "news": "Nvidia reportedly paused AI server shipments to Malaysia, Singapore, Thailand and Indonesia on Nov 26 while it checks compliance with new US curbs, and it lagged the chip rally on Nov 27. That followed the Nov 25 tech sell-off it led as the boost from Jensen Huang's return faded.",
+    "tone": 34,
+    "news": "Nvidia slipped on Nov 30 ahead of Jensen Huang's closed-door House meeting and Senate Banking hearing this week, though it rallied nearly 20% last week after his return. Its Southeast Asia server-shipment pause from Nov 26 is still in place.",
     "pros": [
-     "Chip stocks broadly rebounded on Nov 27",
-     "Huang's reinstatement settled the leadership question"
+     "Huang's reinstatement sparked a near-20% weekly rebound",
+     "Lenders are again pricing loans on Nvidia GPUs as collateral"
     ],
     "cons": [
-     "Southeast Asia shipment pause cuts a fast-growing sales route",
-     "US export curbs on cloud rental to Chinese developers are tightening"
+     "Huang faces congressional questioning this week",
+     "Southeast Asia shipment pause cuts a fast-growing sales route"
     ],
-    "weak": "Its Southeast Asia sales now depend on Washington's export rules, and some of that demand may simply vanish."
+    "weak": "Its Southeast Asia sales now depend on Washington's export rules, and this week's hearings could add new limits."
    },
    "labs": {
-    "tone": 30,
-    "news": "Anthropic traded below its $83 IPO price through Nov 24-25, and bond investors expect its debt to be rated BB, junk, as it carries about $900B in compute commitments. No new lab rounds closed this week."
+    "tone": 36,
+    "news": "Anthropic shares rose about 8% on Nov 30 after trading below the $83 IPO price last week, but bond investors still expect its debt to be rated BB with about $900B of compute commitments. No new lab rounds closed."
    },
    "bigtech": {
-    "tone": 42,
-    "news": "Stocks rose in the shortened Black Friday session on Nov 27, led by chips, after the Nov 25 sell-off. Alphabet's credit default swaps hit a record on Nov 24, and analysts have stopped raising 2026 capex forecasts of about $730B."
+    "tone": 46,
+    "news": "The Nasdaq rose on Nov 30 as AI stocks extended their recovery, though Wall Street was still set for a losing November. Alphabet's CDS hit a record on Nov 24, and 2026 capex forecasts of about $730B have stopped rising."
    },
    "cloud": {
-    "tone": 14,
-    "news": "Five-year CDS spreads on CoreWeave (about 1,300 bp) and Oracle hit records on Nov 24, and CoreWeave's 2031 bonds yield almost 18%. The HY spread is 3.72%, up 0.34 points in 30 days and near its one-year high, and banks are trying to sell AI data-center loans.",
+    "tone": 26,
+    "news": "CoreWeave launched a $4.3B six-year GPU loan backed by its Meta contract on Nov 30, priced at SOFR plus 3.25 with investment-grade ratings expected, and its shares jumped. The HY spread is still 3.68%, up 0.54 points in 30 days, and CoreWeave CDS hit records on Nov 24.",
     "pros": [
-     "Contracted lab and hyperscaler demand is still on the books"
+     "Contract-backed loans can still raise money at investment-grade terms",
+     "Shares rebounded with the AI recovery"
     ],
     "cons": [
-     "CDS pricing implies a high chance CoreWeave defaults",
-     "Banks are selling data-center loans instead of adding",
-     "Junk spreads near their one-year high raise refinancing costs"
+     "Unsecured CoreWeave bonds still yield near 18%",
+     "Junk spreads are up 0.54 points in 30 days"
     ],
-    "weak": "Its loans assume collateral values that wider spreads are already wearing down, so refinancing is the pressure point."
+    "weak": "Only loans tied to top customers like Meta get cheap money; the rest of its debt still prices high default risk."
    },
    "citizens": {
     "tone": 34,
-    "news": "Household electricity prices are up 5.4% from a year ago and energy CPI is up 21%, while gas rose $0.52 in 30 days to $3.30. Loudoun and Prince William in Virginia, the Data Center Alley hubs, are 100% in drought, and Rapid City moved on Nov 25 to cap data-center water use; EIA grid demand data was unavailable today."
+    "news": "Electricity prices are up 5.4% from a year ago, energy CPI is up 21% and gas is $3.30, up $0.52 in 30 days. Grid demand is up 1.4% from last year in PJM and the lower 48 but down 11.9% at SRP in Phoenix; Dallas, Loudoun and Prince William are 100% in drought, Dallas the worst, and nine states have promised or ordered data-center pauses (Nov 29)."
    },
    "spacex": {
-    "tone": 34,
-    "news": "The FCC approved SpaceX's plan for up to a million orbital data-center satellites on Nov 25, and SPCX rose about 3% to about $131 on Nov 27, still below its $135 IPO price. Its CDS also hit a record on Nov 24, and Tesla merger worries hit the stock earlier in the week."
+    "tone": 40,
+    "news": "The WSJ reported Nov 29 that a SpaceX all-stock takeover of Tesla could be agreed around year-end, valuing SpaceX at about $1.8T at Friday's close. Its CDS hit a record on Nov 24 and the stock is still below its $135 IPO price."
    },
    "tesla": {
-    "tone": 40,
-    "news": "Tesla fell nearly 6% on Nov 25 on worries an all-stock SpaceX merger would dilute holders, and special board committees are now running those talks. No new Megapack or capex news."
+    "tone": 50,
+    "news": "CLSA upgraded Tesla to buy on Nov 30, expecting a premium of 20% or more in a SpaceX merger, and the stock rose. Tesla's annual meeting is Thursday with no merger proposal on the agenda."
    },
    "consumer": {
-    "tone": 44,
-    "news": "Black Friday tech deals drove early online spending, and imports from China are up 34% from a year ago ahead of the proposed Section 301 tariffs. Consumer sentiment is weak at 48."
+    "tone": 46,
+    "news": "Electronics were a Black Friday driver as online sales rose 11.1%, and imports from China are up 34% from a year ago ahead of the proposed tariffs. Consumer sentiment is weak at 48."
    },
    "retail": {
-    "tone": 58,
-    "news": "Adobe forecast a record $12.9B of US online Black Friday sales on Nov 27, up about 9%, after about $7.1B on Thanksgiving. October retail sales were up 6.8% from a year ago, though the NRF says fewer people plan to shop this weekend."
+    "tone": 62,
+    "news": "Adobe said Black Friday online sales hit a record $13.1B on Nov 27, up 11.1% and above its forecast, and it expects $15.1B on Cyber Monday (Nov 30). October retail sales were up 6.8% from a year ago."
    },
    "autos": {
     "tone": 32,
@@ -868,20 +868,20 @@
     "news": "No notable news this week. Student loans stand at about $1.78T in the latest data."
    },
    "banks": {
-    "tone": 28,
-    "news": "Banks are trying to sell AI data-center loans and cut their exposure, and CDS on AI borrowers hit records Nov 24. Card delinquency is 2.85%, slightly lower than a year ago."
+    "tone": 32,
+    "news": "Morgan Stanley and MUFG are syndicating CoreWeave's $4.3B Meta-backed loan (Nov 30), a sign lenders still fund contract-backed AI debt, even as European banks try to sell other data-center loans. Card delinquency is 2.85%."
    },
    "fed": {
     "tone": 20,
-    "news": "October core PCE was 3.3%, well above the 2% goal, and markets price about a 95% chance of a hike at the Dec 8-9 FOMC. Fed funds sit at 3.88% in a 3.75-4.00% range, unemployment is 4.1% and the mortgage rate is 7.21%."
+    "news": "Markets price a near-certain quarter-point hike at the Dec 8-9 FOMC after October core PCE ran 3.3%, well above the 2% goal. Fed funds sit at 3.88% in a 3.75-4.00% range, unemployment is 4.1% and the mortgage rate is 7.21%."
    },
    "chips": {
-    "tone": 36,
-    "news": "Chip stocks led the Nov 27 rebound after the index fell as much as 8% on Nov 25, while Nvidia's Southeast Asia shipment pause hangs over the supply chain."
+    "tone": 40,
+    "news": "Chip stocks extended their rebound on Nov 30, with AMD up about 2% premarket, while Nvidia's Southeast Asia shipment pause hangs over the supply chain."
    },
    "power": {
     "tone": 48,
-    "news": "Constellation closed its $5B sale of 4.4 GW of PJM plants to LS Power on Nov 26, and PJM is asking FERC to make big data centers pay for their grid upgrades. Gas rose $0.52 in 30 days to $3.30."
+    "news": "Gas rose $0.52 in 30 days to $3.30, and nine states have promised or ordered data-center pauses, including Texas halting permits pending an audit (Nov 29). Constellation closed its $5B PJM plant sale on Nov 26."
    },
    "healthco": {
     "tone": 44,
@@ -902,20 +902,20 @@
   },
   "flows": {
    "bigtech>nvidia": {
-    "tone": 36,
-    "news": "Analysts stopped raising hyperscaler capex forecasts after October guidance, and Nvidia lagged the Nov 27 chip rally."
+    "tone": 38,
+    "news": "Hyperscaler capex forecasts have stopped rising, and Nvidia slipped on Nov 30 ahead of Huang's hearings."
    },
    "cloud>nvidia": {
-    "tone": 16,
-    "news": "Neocloud chip buying depends on debt, and CoreWeave's bonds near 18% yield and record CDS on Nov 24 make new GPU financing costly."
+    "tone": 26,
+    "news": "CoreWeave's $4.3B GPU-backed loan on Nov 30 shows chip purchases can still be financed when tied to Meta, though its unsecured bonds near 18% keep other GPU funding costly."
    },
    "nvidia>labs": {
     "tone": 34,
     "news": "No new Nvidia lab investments this week, while Anthropic trades below its IPO price."
    },
    "nvidia>cloud": {
-    "tone": 22,
-    "news": "Nvidia's backstop for unused CoreWeave capacity matters more as CoreWeave CDS imply high default risk."
+    "tone": 28,
+    "news": "Nvidia's backstop matters less for the Meta-backed CoreWeave loan, but CoreWeave CDS still imply high default risk."
    },
    "bigtech>labs": {
     "tone": 36,
@@ -935,7 +935,7 @@
    },
    "cloud>citizens": {
     "tone": 30,
-    "news": "Household electricity is up 5.4% from a year ago, and Northern Virginia's data-center hubs are 100% in drought. PJM wants big data centers to pay for their own grid upgrades."
+    "news": "Electricity is up 5.4% from a year ago, PJM demand is up 1.4%, and Dallas and Northern Virginia hubs are 100% in drought. Nine states have promised or ordered data-center pauses (Nov 29)."
    },
    "spacex>nvidia": {
     "tone": 32,
@@ -943,11 +943,11 @@
    },
    "spacex>citizens": {
     "tone": 38,
-    "news": "No new Memphis turbine news this week; the wider fight over data-center water and power, like Rapid City's Nov 25 water cap, continues."
+    "news": "No new Memphis turbine news; the Nov 29 tally of nine states pausing data centers shows local pushback on power and water is widening."
    },
    "tesla>spacex": {
-    "tone": 34,
-    "news": "Tesla's stake, now SpaceX shares, sits below SpaceX's $135 IPO price, and merger committees were set up on Nov 24."
+    "tone": 44,
+    "news": "Tesla's stake, now SpaceX shares, could grow in value if a SpaceX-Tesla merger is agreed around year-end (WSJ, Nov 29), though SpaceX is still below its IPO price."
    },
    "tesla>nvidia": {
     "tone": 42,
@@ -958,8 +958,8 @@
     "news": "No new Megapack orders, but power prices up 5.4% and PJM's push to make data centers bring their own supply support grid-battery demand."
    },
    "citizens>retail": {
-    "tone": 58,
-    "news": "Adobe forecast a record $12.9B of online Black Friday sales, up 9%, and October retail sales were up 6.8% from a year ago."
+    "tone": 62,
+    "news": "Adobe said Black Friday online sales hit a record $13.1B, up 11.1%, with $15.1B expected on Cyber Monday."
    },
    "citizens>autos": {
     "tone": 30,
@@ -974,12 +974,12 @@
     "news": "No notable news this week."
    },
    "citizens>consumer": {
-    "tone": 44,
-    "news": "Tech gadgets are a Black Friday driver, but sentiment at 48 and a 4.1% saving rate limit big-ticket spending."
+    "tone": 46,
+    "news": "Electronics led Black Friday deals as online sales rose 11.1%, though sentiment at 48 and a 4.1% saving rate limit big-ticket spending."
    },
    "retail>bigtech": {
-    "tone": 56,
-    "news": "Strong online holiday traffic supports retailers' cloud and ad spending with Amazon and Google."
+    "tone": 58,
+    "news": "Record online holiday traffic supports retailers' cloud and ad spending with Amazon and Google."
    },
    "bigtech>consumer": {
     "tone": 50,
@@ -990,12 +990,12 @@
     "news": "No notable news this week, and weak car sales limit carmakers' AI chip budgets."
    },
    "banks>cloud": {
-    "tone": 14,
-    "news": "Banks are trying to sell AI data-center loans, and CDS on Oracle and CoreWeave hit records Nov 24."
+    "tone": 28,
+    "news": "Morgan Stanley and MUFG launched CoreWeave's $4.3B Meta-backed loan on Nov 30, while ING and SocGen try to sell other data-center loans."
    },
    "banks>labs": {
-    "tone": 30,
-    "news": "Fund managers expect Anthropic to lean on chip-backed and structured financing rather than unsecured bonds, at junk-level pricing."
+    "tone": 32,
+    "news": "Anthropic is expected to lean on bank loans at about 6.5% and BB bonds at about 7%, junk-level pricing."
    },
    "banks>citizens": {
     "tone": 40,
@@ -1018,16 +1018,16 @@
     "news": "The 30-year mortgage rate is 7.21%, almost a point higher than a year ago, and a December hike would push card and car rates up."
    },
    "fed>cloud": {
-    "tone": 16,
-    "news": "A likely December hike and a 10-year yield of 4.91% add to refinancing costs for debt-funded data centers."
+    "tone": 18,
+    "news": "A near-certain December hike keeps floating-rate data-center loans like CoreWeave's SOFR-plus-3.25 deal expensive, though the 10-year eased 0.15 points to 4.85% in 30 days."
    },
    "fed>labs": {
     "tone": 28,
     "news": "Higher rates make Anthropic's expected junk-rated debt more expensive to raise."
    },
    "fed>bigtech": {
-    "tone": 34,
-    "news": "Hike expectations and a 4.91% 10-year weigh on tech valuations, though stocks bounced on Nov 27."
+    "tone": 38,
+    "news": "Hike expectations weigh on tech valuations, though the 10-year eased to 4.85% and AI stocks recovered on Nov 30."
    },
    "fed>autos": {
     "tone": 26,
@@ -1042,8 +1042,8 @@
     "news": "Proposed Section 301 tariffs of up to 40% on China add to inflation risk with core PCE already at 3.3%."
    },
    "chips>nvidia": {
-    "tone": 36,
-    "news": "TSMC and other chip stocks led the Nov 27 rebound, but Nvidia's Southeast Asia pause clouds near-term orders."
+    "tone": 38,
+    "news": "Chip stocks extended their rebound on Nov 30, but Nvidia's Southeast Asia pause clouds near-term orders."
    },
    "labs>chips": {
     "tone": 32,
@@ -1058,8 +1058,8 @@
     "news": "Constellation's $5B PJM asset sale to LS Power closed Nov 26, and power deals for data centers keep moving."
    },
    "power>cloud": {
-    "tone": 42,
-    "news": "PJM's proposal that big data centers pay for grid upgrades and stay online during disturbances would raise costs for neoclouds."
+    "tone": 38,
+    "news": "Texas halted data-center permits pending an audit and nine states have promised or ordered pauses (Nov 29), which slows new power hookups for neoclouds."
    },
    "power>citizens": {
     "tone": 30,
@@ -1078,8 +1078,8 @@
     "news": "Proposed Section 301 tariffs and partner pushback on Nov 26 raise input-cost risk."
    },
    "citizens>payments": {
-    "tone": 52,
-    "news": "Black Friday card and buy-now-pay-later volumes look strong, with online sales forecast up 9%."
+    "tone": 56,
+    "news": "Record Black Friday online sales of $13.1B (up 11.1%) mean heavy card and buy-now-pay-later volume."
    },
    "payments>banks": {
     "tone": 50,
@@ -1104,8 +1104,1485 @@
   }
  },
  "energy": {
-  "asOf": "2026-11-27",
-  "grid": null,
+  "asOf": "2026-11-30",
+  "grid": {
+   "ERCO": {
+    "name": "ERCOT (Texas)",
+    "date": "2026-11-29",
+    "unit": "GW (daily average)",
+    "avg28": 50.64,
+    "yoy": 0.007,
+    "hist": [
+     [
+      "2026-09-01",
+      71.78
+     ],
+     [
+      "2026-09-02",
+      72.77
+     ],
+     [
+      "2026-09-03",
+      71.05
+     ],
+     [
+      "2026-09-04",
+      71.11
+     ],
+     [
+      "2026-09-05",
+      69.93
+     ],
+     [
+      "2026-09-06",
+      68.9
+     ],
+     [
+      "2026-09-07",
+      71.3
+     ],
+     [
+      "2026-09-08",
+      73.58
+     ],
+     [
+      "2026-09-09",
+      73.04
+     ],
+     [
+      "2026-09-10",
+      70.87
+     ],
+     [
+      "2026-09-11",
+      70.76
+     ],
+     [
+      "2026-09-12",
+      71.57
+     ],
+     [
+      "2026-09-13",
+      71.68
+     ],
+     [
+      "2026-09-14",
+      73.47
+     ],
+     [
+      "2026-09-15",
+      73.47
+     ],
+     [
+      "2026-09-16",
+      72.38
+     ],
+     [
+      "2026-09-17",
+      70.86
+     ],
+     [
+      "2026-09-18",
+      69.09
+     ],
+     [
+      "2026-09-19",
+      67.25
+     ],
+     [
+      "2026-09-20",
+      67.24
+     ],
+     [
+      "2026-09-21",
+      69.76
+     ],
+     [
+      "2026-09-22",
+      69.27
+     ],
+     [
+      "2026-09-23",
+      69.49
+     ],
+     [
+      "2026-09-24",
+      68.69
+     ],
+     [
+      "2026-09-25",
+      66.26
+     ],
+     [
+      "2026-09-26",
+      63.82
+     ],
+     [
+      "2026-09-27",
+      65.33
+     ],
+     [
+      "2026-09-28",
+      67.95
+     ],
+     [
+      "2026-09-29",
+      67.71
+     ],
+     [
+      "2026-09-30",
+      68.22
+     ],
+     [
+      "2026-10-01",
+      62.57
+     ],
+     [
+      "2026-10-02",
+      59.14
+     ],
+     [
+      "2026-10-03",
+      56.73
+     ],
+     [
+      "2026-10-04",
+      54.83
+     ],
+     [
+      "2026-10-05",
+      58.06
+     ],
+     [
+      "2026-10-06",
+      58.46
+     ],
+     [
+      "2026-10-07",
+      58.59
+     ],
+     [
+      "2026-10-08",
+      59.68
+     ],
+     [
+      "2026-10-09",
+      58.84
+     ],
+     [
+      "2026-10-10",
+      57.42
+     ],
+     [
+      "2026-10-11",
+      59.4
+     ],
+     [
+      "2026-10-12",
+      63.17
+     ],
+     [
+      "2026-10-13",
+      67.93
+     ],
+     [
+      "2026-10-14",
+      67.1
+     ],
+     [
+      "2026-10-15",
+      62.66
+     ],
+     [
+      "2026-10-16",
+      52.22
+     ],
+     [
+      "2026-10-17",
+      46.28
+     ],
+     [
+      "2026-10-18",
+      46.4
+     ],
+     [
+      "2026-10-19",
+      49.94
+     ],
+     [
+      "2026-10-20",
+      51.46
+     ],
+     [
+      "2026-10-21",
+      52.92
+     ],
+     [
+      "2026-10-22",
+      53.38
+     ],
+     [
+      "2026-10-23",
+      53.34
+     ],
+     [
+      "2026-10-24",
+      52.63
+     ],
+     [
+      "2026-10-25",
+      51.66
+     ],
+     [
+      "2026-10-26",
+      52.2
+     ],
+     [
+      "2026-10-27",
+      52.95
+     ],
+     [
+      "2026-10-28",
+      54.77
+     ],
+     [
+      "2026-10-29",
+      54.03
+     ],
+     [
+      "2026-10-30",
+      52.06
+     ],
+     [
+      "2026-10-31",
+      52.03
+     ],
+     [
+      "2026-11-01",
+      55.31
+     ],
+     [
+      "2026-11-02",
+      56.92
+     ],
+     [
+      "2026-11-03",
+      54.05
+     ],
+     [
+      "2026-11-04",
+      51.0
+     ],
+     [
+      "2026-11-05",
+      52.16
+     ],
+     [
+      "2026-11-06",
+      51.35
+     ],
+     [
+      "2026-11-07",
+      49.22
+     ],
+     [
+      "2026-11-08",
+      47.99
+     ],
+     [
+      "2026-11-09",
+      48.77
+     ],
+     [
+      "2026-11-10",
+      49.39
+     ],
+     [
+      "2026-11-11",
+      49.73
+     ],
+     [
+      "2026-11-12",
+      49.57
+     ],
+     [
+      "2026-11-13",
+      49.25
+     ],
+     [
+      "2026-11-14",
+      47.47
+     ],
+     [
+      "2026-11-15",
+      49.19
+     ],
+     [
+      "2026-11-16",
+      50.17
+     ],
+     [
+      "2026-11-17",
+      50.3
+     ],
+     [
+      "2026-11-18",
+      50.21
+     ],
+     [
+      "2026-11-19",
+      49.9
+     ],
+     [
+      "2026-11-20",
+      50.15
+     ],
+     [
+      "2026-11-21",
+      49.31
+     ],
+     [
+      "2026-11-22",
+      49.54
+     ],
+     [
+      "2026-11-23",
+      50.69
+     ],
+     [
+      "2026-11-24",
+      53.88
+     ],
+     [
+      "2026-11-25",
+      54.96
+     ],
+     [
+      "2026-11-26",
+      53.54
+     ],
+     [
+      "2026-11-27",
+      51.35
+     ],
+     [
+      "2026-11-28",
+      49.32
+     ],
+     [
+      "2026-11-29",
+      48.58
+     ]
+    ]
+   },
+   "PJM": {
+    "name": "PJM (Mid-Atlantic, incl. Northern Virginia)",
+    "date": "2026-11-29",
+    "unit": "GW (daily average)",
+    "avg28": 90.48,
+    "yoy": 0.0137,
+    "hist": [
+     [
+      "2026-09-01",
+      125.07
+     ],
+     [
+      "2026-09-02",
+      123.55
+     ],
+     [
+      "2026-09-03",
+      125.2
+     ],
+     [
+      "2026-09-04",
+      121.42
+     ],
+     [
+      "2026-09-05",
+      106.35
+     ],
+     [
+      "2026-09-06",
+      96.04
+     ],
+     [
+      "2026-09-07",
+      94.64
+     ],
+     [
+      "2026-09-08",
+      104.42
+     ],
+     [
+      "2026-09-09",
+      113.29
+     ],
+     [
+      "2026-09-10",
+      113.81
+     ],
+     [
+      "2026-09-11",
+      107.32
+     ],
+     [
+      "2026-09-12",
+      100.23
+     ],
+     [
+      "2026-09-13",
+      103.08
+     ],
+     [
+      "2026-09-14",
+      98.43
+     ],
+     [
+      "2026-09-15",
+      96.83
+     ],
+     [
+      "2026-09-16",
+      105.28
+     ],
+     [
+      "2026-09-17",
+      109.71
+     ],
+     [
+      "2026-09-18",
+      107.26
+     ],
+     [
+      "2026-09-19",
+      93.88
+     ],
+     [
+      "2026-09-20",
+      95.19
+     ],
+     [
+      "2026-09-21",
+      94.2
+     ],
+     [
+      "2026-09-22",
+      89.21
+     ],
+     [
+      "2026-09-23",
+      86.51
+     ],
+     [
+      "2026-09-24",
+      85.32
+     ],
+     [
+      "2026-09-25",
+      84.35
+     ],
+     [
+      "2026-09-26",
+      80.4
+     ],
+     [
+      "2026-09-27",
+      79.97
+     ],
+     [
+      "2026-09-28",
+      87.26
+     ],
+     [
+      "2026-09-29",
+      89.92
+     ],
+     [
+      "2026-09-30",
+      91.63
+     ],
+     [
+      "2026-10-01",
+      97.0
+     ],
+     [
+      "2026-10-02",
+      95.77
+     ],
+     [
+      "2026-10-03",
+      82.02
+     ],
+     [
+      "2026-10-04",
+      80.6
+     ],
+     [
+      "2026-10-05",
+      85.1
+     ],
+     [
+      "2026-10-06",
+      84.13
+     ],
+     [
+      "2026-10-07",
+      85.72
+     ],
+     [
+      "2026-10-08",
+      86.45
+     ],
+     [
+      "2026-10-09",
+      85.18
+     ],
+     [
+      "2026-10-10",
+      80.72
+     ],
+     [
+      "2026-10-11",
+      82.42
+     ],
+     [
+      "2026-10-12",
+      89.53
+     ],
+     [
+      "2026-10-13",
+      94.02
+     ],
+     [
+      "2026-10-14",
+      96.18
+     ],
+     [
+      "2026-10-15",
+      89.63
+     ],
+     [
+      "2026-10-16",
+      90.03
+     ],
+     [
+      "2026-10-17",
+      80.76
+     ],
+     [
+      "2026-10-18",
+      80.72
+     ],
+     [
+      "2026-10-19",
+      87.42
+     ],
+     [
+      "2026-10-20",
+      86.82
+     ],
+     [
+      "2026-10-21",
+      86.47
+     ],
+     [
+      "2026-10-22",
+      87.32
+     ],
+     [
+      "2026-10-23",
+      85.94
+     ],
+     [
+      "2026-10-24",
+      82.19
+     ],
+     [
+      "2026-10-25",
+      81.64
+     ],
+     [
+      "2026-10-26",
+      87.51
+     ],
+     [
+      "2026-10-27",
+      87.35
+     ],
+     [
+      "2026-10-28",
+      87.59
+     ],
+     [
+      "2026-10-29",
+      87.67
+     ],
+     [
+      "2026-10-30",
+      85.58
+     ],
+     [
+      "2026-10-31",
+      80.88
+     ],
+     [
+      "2026-11-01",
+      84.54
+     ],
+     [
+      "2026-11-02",
+      87.38
+     ],
+     [
+      "2026-11-03",
+      88.46
+     ],
+     [
+      "2026-11-04",
+      87.9
+     ],
+     [
+      "2026-11-05",
+      88.99
+     ],
+     [
+      "2026-11-06",
+      87.98
+     ],
+     [
+      "2026-11-07",
+      84.02
+     ],
+     [
+      "2026-11-08",
+      83.71
+     ],
+     [
+      "2026-11-09",
+      88.84
+     ],
+     [
+      "2026-11-10",
+      89.01
+     ],
+     [
+      "2026-11-11",
+      88.75
+     ],
+     [
+      "2026-11-12",
+      90.89
+     ],
+     [
+      "2026-11-13",
+      94.21
+     ],
+     [
+      "2026-11-14",
+      92.39
+     ],
+     [
+      "2026-11-15",
+      90.12
+     ],
+     [
+      "2026-11-16",
+      95.22
+     ],
+     [
+      "2026-11-17",
+      95.9
+     ],
+     [
+      "2026-11-18",
+      95.17
+     ],
+     [
+      "2026-11-19",
+      94.07
+     ],
+     [
+      "2026-11-20",
+      91.6
+     ],
+     [
+      "2026-11-21",
+      86.56
+     ],
+     [
+      "2026-11-22",
+      84.98
+     ],
+     [
+      "2026-11-23",
+      90.34
+     ],
+     [
+      "2026-11-24",
+      96.5
+     ],
+     [
+      "2026-11-25",
+      101.05
+     ],
+     [
+      "2026-11-26",
+      91.09
+     ],
+     [
+      "2026-11-27",
+      90.3
+     ],
+     [
+      "2026-11-28",
+      88.72
+     ],
+     [
+      "2026-11-29",
+      89.34
+     ]
+    ]
+   },
+   "SRP": {
+    "name": "SRP (Phoenix area, Arizona)",
+    "date": "2026-11-29",
+    "unit": "GW (daily average)",
+    "avg28": 3.03,
+    "yoy": -0.1188,
+    "hist": [
+     [
+      "2026-09-01",
+      5.15
+     ],
+     [
+      "2026-09-02",
+      5.76
+     ],
+     [
+      "2026-09-03",
+      5.38
+     ],
+     [
+      "2026-09-04",
+      5.31
+     ],
+     [
+      "2026-09-05",
+      5.39
+     ],
+     [
+      "2026-09-06",
+      5.26
+     ],
+     [
+      "2026-09-07",
+      5.13
+     ],
+     [
+      "2026-09-08",
+      5.88
+     ],
+     [
+      "2026-09-09",
+      5.88
+     ],
+     [
+      "2026-09-10",
+      5.89
+     ],
+     [
+      "2026-09-11",
+      5.23
+     ],
+     [
+      "2026-09-12",
+      4.98
+     ],
+     [
+      "2026-09-13",
+      5.4
+     ],
+     [
+      "2026-09-14",
+      5.12
+     ],
+     [
+      "2026-09-15",
+      5.04
+     ],
+     [
+      "2026-09-16",
+      4.64
+     ],
+     [
+      "2026-09-17",
+      4.28
+     ],
+     [
+      "2026-09-18",
+      4.25
+     ],
+     [
+      "2026-09-19",
+      4.16
+     ],
+     [
+      "2026-09-20",
+      4.54
+     ],
+     [
+      "2026-09-21",
+      5.02
+     ],
+     [
+      "2026-09-22",
+      4.26
+     ],
+     [
+      "2026-09-23",
+      5.01
+     ],
+     [
+      "2026-09-24",
+      4.39
+     ],
+     [
+      "2026-09-25",
+      4.06
+     ],
+     [
+      "2026-09-26",
+      3.94
+     ],
+     [
+      "2026-09-27",
+      4.61
+     ],
+     [
+      "2026-09-28",
+      3.56
+     ],
+     [
+      "2026-09-29",
+      3.44
+     ],
+     [
+      "2026-09-30",
+      3.02
+     ],
+     [
+      "2026-10-01",
+      3.19
+     ],
+     [
+      "2026-10-02",
+      3.42
+     ],
+     [
+      "2026-10-03",
+      4.66
+     ],
+     [
+      "2026-10-04",
+      4.12
+     ],
+     [
+      "2026-10-05",
+      4.94
+     ],
+     [
+      "2026-10-06",
+      4.24
+     ],
+     [
+      "2026-10-07",
+      4.82
+     ],
+     [
+      "2026-10-08",
+      5.03
+     ],
+     [
+      "2026-10-09",
+      4.99
+     ],
+     [
+      "2026-10-10",
+      3.72
+     ],
+     [
+      "2026-10-11",
+      2.93
+     ],
+     [
+      "2026-10-12",
+      3.08
+     ],
+     [
+      "2026-10-13",
+      2.95
+     ],
+     [
+      "2026-10-14",
+      2.65
+     ],
+     [
+      "2026-10-15",
+      2.71
+     ],
+     [
+      "2026-10-16",
+      2.88
+     ],
+     [
+      "2026-10-17",
+      3.43
+     ],
+     [
+      "2026-10-18",
+      2.77
+     ],
+     [
+      "2026-10-19",
+      3.12
+     ],
+     [
+      "2026-10-20",
+      3.67
+     ],
+     [
+      "2026-10-21",
+      4.07
+     ],
+     [
+      "2026-10-22",
+      3.54
+     ],
+     [
+      "2026-10-23",
+      3.14
+     ],
+     [
+      "2026-10-24",
+      2.14
+     ],
+     [
+      "2026-10-25",
+      3.12
+     ],
+     [
+      "2026-10-26",
+      3.46
+     ],
+     [
+      "2026-10-27",
+      2.84
+     ],
+     [
+      "2026-10-28",
+      2.53
+     ],
+     [
+      "2026-10-29",
+      3.12
+     ],
+     [
+      "2026-10-30",
+      3.32
+     ],
+     [
+      "2026-10-31",
+      2.9
+     ],
+     [
+      "2026-11-01",
+      2.51
+     ],
+     [
+      "2026-11-02",
+      2.03
+     ],
+     [
+      "2026-11-03",
+      2.86
+     ],
+     [
+      "2026-11-04",
+      2.85
+     ],
+     [
+      "2026-11-05",
+      3.21
+     ],
+     [
+      "2026-11-06",
+      3.75
+     ],
+     [
+      "2026-11-07",
+      3.98
+     ],
+     [
+      "2026-11-08",
+      3.66
+     ],
+     [
+      "2026-11-09",
+      3.35
+     ],
+     [
+      "2026-11-10",
+      2.67
+     ],
+     [
+      "2026-11-11",
+      3.05
+     ],
+     [
+      "2026-11-12",
+      3.87
+     ],
+     [
+      "2026-11-13",
+      3.59
+     ],
+     [
+      "2026-11-14",
+      2.23
+     ],
+     [
+      "2026-11-15",
+      2.84
+     ],
+     [
+      "2026-11-16",
+      3.73
+     ],
+     [
+      "2026-11-17",
+      3.45
+     ],
+     [
+      "2026-11-18",
+      2.7
+     ],
+     [
+      "2026-11-19",
+      3.01
+     ],
+     [
+      "2026-11-20",
+      2.33
+     ],
+     [
+      "2026-11-21",
+      1.85
+     ],
+     [
+      "2026-11-22",
+      3.19
+     ],
+     [
+      "2026-11-23",
+      3.64
+     ],
+     [
+      "2026-11-24",
+      4.22
+     ],
+     [
+      "2026-11-25",
+      3.28
+     ],
+     [
+      "2026-11-26",
+      3.1
+     ],
+     [
+      "2026-11-27",
+      1.64
+     ],
+     [
+      "2026-11-28",
+      1.71
+     ],
+     [
+      "2026-11-29",
+      3.0
+     ]
+    ]
+   },
+   "US48": {
+    "name": "Lower 48 states",
+    "date": "2026-11-29",
+    "unit": "GW (daily average)",
+    "avg28": 452.1,
+    "yoy": 0.0137,
+    "hist": [
+     [
+      "2026-09-01",
+      612.05
+     ],
+     [
+      "2026-09-02",
+      615.43
+     ],
+     [
+      "2026-09-03",
+      616.8
+     ],
+     [
+      "2026-09-04",
+      609.76
+     ],
+     [
+      "2026-09-05",
+      569.11
+     ],
+     [
+      "2026-09-06",
+      538.04
+     ],
+     [
+      "2026-09-07",
+      535.87
+     ],
+     [
+      "2026-09-08",
+      574.21
+     ],
+     [
+      "2026-09-09",
+      597.37
+     ],
+     [
+      "2026-09-10",
+      592.8
+     ],
+     [
+      "2026-09-11",
+      572.17
+     ],
+     [
+      "2026-09-12",
+      543.32
+     ],
+     [
+      "2026-09-13",
+      542.89
+     ],
+     [
+      "2026-09-14",
+      551.53
+     ],
+     [
+      "2026-09-15",
+      553.41
+     ],
+     [
+      "2026-09-16",
+      560.59
+     ],
+     [
+      "2026-09-17",
+      566.03
+     ],
+     [
+      "2026-09-18",
+      557.92
+     ],
+     [
+      "2026-09-19",
+      518.46
+     ],
+     [
+      "2026-09-20",
+      512.35
+     ],
+     [
+      "2026-09-21",
+      524.08
+     ],
+     [
+      "2026-09-22",
+      509.4
+     ],
+     [
+      "2026-09-23",
+      498.44
+     ],
+     [
+      "2026-09-24",
+      490.28
+     ],
+     [
+      "2026-09-25",
+      479.58
+     ],
+     [
+      "2026-09-26",
+      456.69
+     ],
+     [
+      "2026-09-27",
+      459.34
+     ],
+     [
+      "2026-09-28",
+      488.99
+     ],
+     [
+      "2026-09-29",
+      493.17
+     ],
+     [
+      "2026-09-30",
+      505.53
+     ],
+     [
+      "2026-10-01",
+      511.38
+     ],
+     [
+      "2026-10-02",
+      506.23
+     ],
+     [
+      "2026-10-03",
+      469.68
+     ],
+     [
+      "2026-10-04",
+      459.66
+     ],
+     [
+      "2026-10-05",
+      484.55
+     ],
+     [
+      "2026-10-06",
+      480.88
+     ],
+     [
+      "2026-10-07",
+      483.89
+     ],
+     [
+      "2026-10-08",
+      487.09
+     ],
+     [
+      "2026-10-09",
+      477.72
+     ],
+     [
+      "2026-10-10",
+      451.14
+     ],
+     [
+      "2026-10-11",
+      454.91
+     ],
+     [
+      "2026-10-12",
+      487.11
+     ],
+     [
+      "2026-10-13",
+      502.36
+     ],
+     [
+      "2026-10-14",
+      499.27
+     ],
+     [
+      "2026-10-15",
+      488.54
+     ],
+     [
+      "2026-10-16",
+      470.44
+     ],
+     [
+      "2026-10-17",
+      420.18
+     ],
+     [
+      "2026-10-18",
+      414.2
+     ],
+     [
+      "2026-10-19",
+      443.6
+     ],
+     [
+      "2026-10-20",
+      447.14
+     ],
+     [
+      "2026-10-21",
+      447.47
+     ],
+     [
+      "2026-10-22",
+      448.4
+     ],
+     [
+      "2026-10-23",
+      442.77
+     ],
+     [
+      "2026-10-24",
+      422.83
+     ],
+     [
+      "2026-10-25",
+      420.37
+     ],
+     [
+      "2026-10-26",
+      446.0
+     ],
+     [
+      "2026-10-27",
+      447.73
+     ],
+     [
+      "2026-10-28",
+      454.14
+     ],
+     [
+      "2026-10-29",
+      454.84
+     ],
+     [
+      "2026-10-30",
+      447.22
+     ],
+     [
+      "2026-10-31",
+      425.15
+     ],
+     [
+      "2026-11-01",
+      437.47
+     ],
+     [
+      "2026-11-02",
+      452.05
+     ],
+     [
+      "2026-11-03",
+      454.51
+     ],
+     [
+      "2026-11-04",
+      449.75
+     ],
+     [
+      "2026-11-05",
+      455.24
+     ],
+     [
+      "2026-11-06",
+      450.13
+     ],
+     [
+      "2026-11-07",
+      427.38
+     ],
+     [
+      "2026-11-08",
+      422.0
+     ],
+     [
+      "2026-11-09",
+      446.03
+     ],
+     [
+      "2026-11-10",
+      446.61
+     ],
+     [
+      "2026-11-11",
+      445.99
+     ],
+     [
+      "2026-11-12",
+      450.41
+     ],
+     [
+      "2026-11-13",
+      459.51
+     ],
+     [
+      "2026-11-14",
+      445.68
+     ],
+     [
+      "2026-11-15",
+      447.5
+     ],
+     [
+      "2026-11-16",
+      469.32
+     ],
+     [
+      "2026-11-17",
+      470.73
+     ],
+     [
+      "2026-11-18",
+      466.43
+     ],
+     [
+      "2026-11-19",
+      462.1
+     ],
+     [
+      "2026-11-20",
+      454.8
+     ],
+     [
+      "2026-11-21",
+      435.13
+     ],
+     [
+      "2026-11-22",
+      432.7
+     ],
+     [
+      "2026-11-23",
+      457.49
+     ],
+     [
+      "2026-11-24",
+      477.28
+     ],
+     [
+      "2026-11-25",
+      488.78
+     ],
+     [
+      "2026-11-26",
+      457.96
+     ],
+     [
+      "2026-11-27",
+      450.54
+     ],
+     [
+      "2026-11-28",
+      441.13
+     ],
+     [
+      "2026-11-29",
+      441.55
+     ]
+    ]
+   }
+  },
   "prices": {
    "gas": {
     "id": "DHHNGSP",
@@ -2015,9 +3492,7 @@
    "avgDsci": 116,
    "source": "US Drought Monitor (droughtmonitor.unl.edu)"
   },
-  "errors": [
-   "EIA grid demand: The read operation timed out"
-  ]
+  "errors": []
  },
  "society": {
   "retail": {
@@ -5905,152 +7380,152 @@
    "id": "DFF",
    "label": "Effective federal funds rate, %",
    "value": 3.88,
-   "date": "2026-11-24",
+   "date": "2026-11-26",
    "yoy": -0.0026,
    "chg1y": -0.01,
    "hist": [
     [
-     "2026-03-24",
+     "2026-03-26",
      3.64
     ],
     [
-     "2026-03-31",
+     "2026-04-02",
      3.64
     ],
     [
-     "2026-04-07",
+     "2026-04-09",
      3.64
     ],
     [
-     "2026-04-14",
+     "2026-04-16",
      3.64
     ],
     [
-     "2026-04-21",
+     "2026-04-23",
      3.64
     ],
     [
-     "2026-04-28",
+     "2026-04-30",
      3.64
     ],
     [
-     "2026-05-05",
-     3.64
-    ],
-    [
-     "2026-05-12",
+     "2026-05-07",
      3.63
     ],
     [
-     "2026-05-19",
+     "2026-05-14",
+     3.63
+    ],
+    [
+     "2026-05-21",
      3.62
     ],
     [
-     "2026-05-26",
+     "2026-05-28",
      3.62
     ],
     [
-     "2026-06-02",
+     "2026-06-04",
      3.62
     ],
     [
-     "2026-06-09",
+     "2026-06-11",
      3.62
     ],
     [
-     "2026-06-16",
+     "2026-06-18",
      3.63
     ],
     [
-     "2026-06-23",
+     "2026-06-25",
      3.63
     ],
     [
-     "2026-06-30",
+     "2026-07-02",
      3.63
     ],
     [
-     "2026-07-07",
+     "2026-07-09",
+     3.62
+    ],
+    [
+     "2026-07-16",
      3.63
     ],
     [
-     "2026-07-14",
+     "2026-07-23",
      3.63
     ],
     [
-     "2026-07-21",
+     "2026-07-30",
      3.63
     ],
     [
-     "2026-07-28",
+     "2026-08-06",
      3.63
     ],
     [
-     "2026-08-04",
+     "2026-08-13",
      3.63
     ],
     [
-     "2026-08-11",
+     "2026-08-20",
      3.63
     ],
     [
-     "2026-08-18",
+     "2026-08-27",
      3.63
     ],
     [
-     "2026-08-25",
+     "2026-09-03",
      3.63
     ],
     [
-     "2026-09-01",
+     "2026-09-10",
      3.63
     ],
     [
-     "2026-09-08",
-     3.63
-    ],
-    [
-     "2026-09-15",
-     3.63
-    ],
-    [
-     "2026-09-22",
+     "2026-09-17",
      3.88
     ],
     [
-     "2026-09-29",
+     "2026-09-24",
      3.88
     ],
     [
-     "2026-10-06",
+     "2026-10-01",
      3.88
     ],
     [
-     "2026-10-13",
+     "2026-10-08",
      3.88
     ],
     [
-     "2026-10-20",
+     "2026-10-15",
      3.88
     ],
     [
-     "2026-10-27",
+     "2026-10-22",
      3.88
     ],
     [
-     "2026-11-03",
+     "2026-10-29",
      3.88
     ],
     [
-     "2026-11-10",
+     "2026-11-05",
      3.88
     ],
     [
-     "2026-11-17",
+     "2026-11-12",
      3.88
     ],
     [
-     "2026-11-24",
+     "2026-11-19",
+     3.88
+    ],
+    [
+     "2026-11-26",
      3.88
     ]
    ],
@@ -6060,152 +7535,152 @@
    "id": "DFEDTARU",
    "label": "Federal funds target range, upper limit, %",
    "value": 4.0,
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "yoy": 0.0,
    "chg1y": 0.0,
    "hist": [
     [
-     "2026-03-27",
+     "2026-03-30",
      3.75
     ],
     [
-     "2026-04-03",
+     "2026-04-06",
      3.75
     ],
     [
-     "2026-04-10",
+     "2026-04-13",
      3.75
     ],
     [
-     "2026-04-17",
+     "2026-04-20",
      3.75
     ],
     [
-     "2026-04-24",
+     "2026-04-27",
      3.75
     ],
     [
-     "2026-05-01",
+     "2026-05-04",
      3.75
     ],
     [
-     "2026-05-08",
+     "2026-05-11",
      3.75
     ],
     [
-     "2026-05-15",
+     "2026-05-18",
      3.75
     ],
     [
-     "2026-05-22",
+     "2026-05-25",
      3.75
     ],
     [
-     "2026-05-29",
+     "2026-06-01",
      3.75
     ],
     [
-     "2026-06-05",
+     "2026-06-08",
      3.75
     ],
     [
-     "2026-06-12",
+     "2026-06-15",
      3.75
     ],
     [
-     "2026-06-19",
+     "2026-06-22",
      3.75
     ],
     [
-     "2026-06-26",
+     "2026-06-29",
      3.75
     ],
     [
-     "2026-07-03",
+     "2026-07-06",
      3.75
     ],
     [
-     "2026-07-10",
+     "2026-07-13",
      3.75
     ],
     [
-     "2026-07-17",
+     "2026-07-20",
      3.75
     ],
     [
-     "2026-07-24",
+     "2026-07-27",
      3.75
     ],
     [
-     "2026-07-31",
+     "2026-08-03",
      3.75
     ],
     [
-     "2026-08-07",
+     "2026-08-10",
      3.75
     ],
     [
-     "2026-08-14",
+     "2026-08-17",
      3.75
     ],
     [
-     "2026-08-21",
+     "2026-08-24",
      3.75
     ],
     [
-     "2026-08-28",
+     "2026-08-31",
      3.75
     ],
     [
-     "2026-09-04",
+     "2026-09-07",
      3.75
     ],
     [
-     "2026-09-11",
+     "2026-09-14",
      3.75
     ],
     [
-     "2026-09-18",
+     "2026-09-21",
      4.0
     ],
     [
-     "2026-09-25",
+     "2026-09-28",
      4.0
     ],
     [
-     "2026-10-02",
+     "2026-10-05",
      4.0
     ],
     [
-     "2026-10-09",
+     "2026-10-12",
      4.0
     ],
     [
-     "2026-10-16",
+     "2026-10-19",
      4.0
     ],
     [
-     "2026-10-23",
+     "2026-10-26",
      4.0
     ],
     [
-     "2026-10-30",
+     "2026-11-02",
      4.0
     ],
     [
-     "2026-11-06",
+     "2026-11-09",
      4.0
     ],
     [
-     "2026-11-13",
+     "2026-11-16",
      4.0
     ],
     [
-     "2026-11-20",
+     "2026-11-23",
      4.0
     ],
     [
-     "2026-11-27",
+     "2026-11-30",
      4.0
     ]
    ],
@@ -6215,152 +7690,152 @@
    "id": "DFEDTARL",
    "label": "Federal funds target range, lower limit, %",
    "value": 3.75,
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "yoy": 0.0,
    "chg1y": 0.0,
    "hist": [
     [
-     "2026-03-27",
+     "2026-03-30",
      3.5
     ],
     [
-     "2026-04-03",
+     "2026-04-06",
      3.5
     ],
     [
-     "2026-04-10",
+     "2026-04-13",
      3.5
     ],
     [
-     "2026-04-17",
+     "2026-04-20",
      3.5
     ],
     [
-     "2026-04-24",
+     "2026-04-27",
      3.5
     ],
     [
-     "2026-05-01",
+     "2026-05-04",
      3.5
     ],
     [
-     "2026-05-08",
+     "2026-05-11",
      3.5
     ],
     [
-     "2026-05-15",
+     "2026-05-18",
      3.5
     ],
     [
-     "2026-05-22",
+     "2026-05-25",
      3.5
     ],
     [
-     "2026-05-29",
+     "2026-06-01",
      3.5
     ],
     [
-     "2026-06-05",
+     "2026-06-08",
      3.5
     ],
     [
-     "2026-06-12",
+     "2026-06-15",
      3.5
     ],
     [
-     "2026-06-19",
+     "2026-06-22",
      3.5
     ],
     [
-     "2026-06-26",
+     "2026-06-29",
      3.5
     ],
     [
-     "2026-07-03",
+     "2026-07-06",
      3.5
     ],
     [
-     "2026-07-10",
+     "2026-07-13",
      3.5
     ],
     [
-     "2026-07-17",
+     "2026-07-20",
      3.5
     ],
     [
-     "2026-07-24",
+     "2026-07-27",
      3.5
     ],
     [
-     "2026-07-31",
+     "2026-08-03",
      3.5
     ],
     [
-     "2026-08-07",
+     "2026-08-10",
      3.5
     ],
     [
-     "2026-08-14",
+     "2026-08-17",
      3.5
     ],
     [
-     "2026-08-21",
+     "2026-08-24",
      3.5
     ],
     [
-     "2026-08-28",
+     "2026-08-31",
      3.5
     ],
     [
-     "2026-09-04",
+     "2026-09-07",
      3.5
     ],
     [
-     "2026-09-11",
+     "2026-09-14",
      3.5
     ],
     [
-     "2026-09-18",
+     "2026-09-21",
      3.75
     ],
     [
-     "2026-09-25",
+     "2026-09-28",
      3.75
     ],
     [
-     "2026-10-02",
+     "2026-10-05",
      3.75
     ],
     [
-     "2026-10-09",
+     "2026-10-12",
      3.75
     ],
     [
-     "2026-10-16",
+     "2026-10-19",
      3.75
     ],
     [
-     "2026-10-23",
+     "2026-10-26",
      3.75
     ],
     [
-     "2026-10-30",
+     "2026-11-02",
      3.75
     ],
     [
-     "2026-11-06",
+     "2026-11-09",
      3.75
     ],
     [
-     "2026-11-13",
+     "2026-11-16",
      3.75
     ],
     [
-     "2026-11-20",
+     "2026-11-23",
      3.75
     ],
     [
-     "2026-11-27",
+     "2026-11-30",
      3.75
     ]
    ],
@@ -6369,154 +7844,154 @@
   "balance": {
    "id": "WALCL",
    "label": "Federal Reserve total assets, $M (weekly)",
-   "value": 6741452.0,
-   "date": "2026-11-18",
-   "yoy": 0.0284,
-   "chg1y": 186169.0,
+   "value": 6732044.0,
+   "date": "2026-11-25",
+   "yoy": 0.0274,
+   "chg1y": 179625.0,
    "hist": [
     [
-     "2025-07-16",
-     6659273.0
+     "2025-07-23",
+     6657715.0
     ],
     [
-     "2025-07-30",
-     6642578.0
+     "2025-08-06",
+     6640843.0
     ],
     [
-     "2025-08-13",
-     6643615.0
+     "2025-08-20",
+     6618415.0
     ],
     [
-     "2025-08-27",
-     6603384.0
+     "2025-09-03",
+     6602071.0
     ],
     [
-     "2025-09-10",
-     6605962.0
+     "2025-09-17",
+     6608597.0
     ],
     [
-     "2025-09-24",
-     6608395.0
+     "2025-10-01",
+     6587119.0
     ],
     [
-     "2025-10-08",
-     6590815.0
+     "2025-10-15",
+     6596454.0
     ],
     [
-     "2025-10-22",
-     6589533.0
+     "2025-10-29",
+     6587034.0
     ],
     [
-     "2025-11-05",
-     6572732.0
+     "2025-11-12",
+     6580462.0
     ],
     [
-     "2025-11-19",
-     6555283.0
+     "2025-11-26",
+     6552419.0
     ],
     [
-     "2025-12-03",
-     6535781.0
+     "2025-12-10",
+     6539303.0
     ],
     [
-     "2025-12-17",
-     6556861.0
+     "2025-12-24",
+     6581231.0
     ],
     [
-     "2025-12-31",
-     6640618.0
+     "2026-01-07",
+     6573602.0
     ],
     [
-     "2026-01-14",
-     6581700.0
+     "2026-01-21",
+     6584580.0
     ],
     [
-     "2026-01-28",
-     6587568.0
+     "2026-02-04",
+     6605909.0
     ],
     [
-     "2026-02-11",
-     6622382.0
+     "2026-02-18",
+     6613395.0
     ],
     [
-     "2026-02-25",
-     6613797.0
+     "2026-03-04",
+     6628894.0
     ],
     [
-     "2026-03-11",
-     6646344.0
+     "2026-03-18",
+     6655939.0
     ],
     [
-     "2026-03-25",
-     6657161.0
+     "2026-04-01",
+     6675344.0
     ],
     [
-     "2026-04-08",
-     6693871.0
+     "2026-04-15",
+     6705696.0
     ],
     [
-     "2026-04-22",
-     6707419.0
+     "2026-04-29",
+     6699950.0
     ],
     [
-     "2026-05-06",
-     6709505.0
+     "2026-05-13",
+     6728502.0
     ],
     [
-     "2026-05-20",
-     6713643.0
+     "2026-05-27",
+     6704383.0
     ],
     [
-     "2026-06-03",
-     6711495.0
+     "2026-06-10",
+     6725397.0
     ],
     [
-     "2026-06-17",
-     6736424.0
+     "2026-06-24",
+     6735645.0
     ],
     [
-     "2026-07-01",
-     6724564.0
+     "2026-07-08",
+     6735609.0
     ],
     [
-     "2026-07-15",
-     6743028.0
+     "2026-07-22",
+     6747378.0
     ],
     [
-     "2026-07-29",
-     6738190.0
+     "2026-08-05",
+     6748567.0
     ],
     [
-     "2026-08-12",
-     6759955.0
+     "2026-08-19",
+     6745699.0
     ],
     [
-     "2026-08-26",
-     6730912.0
+     "2026-09-02",
+     6737204.0
     ],
     [
-     "2026-09-09",
-     6740619.0
+     "2026-09-16",
+     6746548.0
     ],
     [
-     "2026-09-23",
-     6747704.0
+     "2026-09-30",
+     6743031.0
     ],
     [
-     "2026-10-07",
-     6747560.0
+     "2026-10-14",
+     6755639.0
     ],
     [
-     "2026-10-21",
-     6753604.0
+     "2026-10-28",
+     6745635.0
     ],
     [
-     "2026-11-04",
-     6748145.0
+     "2026-11-11",
+     6758867.0
     ],
     [
-     "2026-11-18",
-     6741452.0
+     "2026-11-25",
+     6732044.0
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/WALCL"
