@@ -1,45 +1,41 @@
 {
- "date": "2026-12-10",
- "asOf": "2026-12-10T16:03:42+00:00",
+ "date": "2026-12-11",
+ "asOf": "2026-12-11T16:06:02+00:00",
  "series": {
   "bbb": {
    "id": "BAMLC0A4CBBB",
    "label": "ICE BofA BBB US corporate bond spread (OAS), %",
-   "value": 1.2,
-   "date": "2026-12-08",
-   "avg1y": 1.017,
+   "value": 1.21,
+   "date": "2026-12-10",
+   "avg1y": 1.019,
    "max1y": 1.24,
    "min1y": 0.92,
-   "chg30": 0.04,
+   "chg30": 0.09,
    "hist": [],
    "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB"
   },
   "hy": {
    "id": "BAMLH0A0HYM2",
    "label": "ICE BofA US high-yield bond spread (OAS), %",
-   "value": 3.6,
-   "date": "2026-12-08",
-   "avg1y": 2.936,
+   "value": 3.76,
+   "date": "2026-12-10",
+   "avg1y": 2.942,
    "max1y": 3.77,
    "min1y": 2.6,
-   "chg30": 0.18,
+   "chg30": 0.46,
    "hist": [],
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
   },
   "t10": {
    "id": "DGS10",
    "label": "10-year US Treasury yield, %",
-   "value": 5.01,
-   "date": "2026-12-08",
-   "avg1y": 4.551,
+   "value": 4.92,
+   "date": "2026-12-09",
+   "avg1y": 4.554,
    "max1y": 5.31,
    "min1y": 3.97,
-   "chg30": 0.15,
+   "chg30": 0.04,
    "hist": [
-    [
-     "2026-06-16",
-     4.43
-    ],
     [
      "2026-06-17",
      4.49
@@ -515,6 +511,10 @@
     [
      "2026-12-08",
      5.01
+    ],
+    [
+     "2026-12-09",
+     4.92
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/DGS10"
@@ -532,6 +532,39 @@
    "title": "Nvidia filed its delayed quarterly report late on Dec 9, after its internal-control problems had rattled investors earlier in the week.",
    "source": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/10/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "stress",
+   "status": "closed",
+   "who": "Nvidia, AMD, Intel",
+   "node": "nvidia",
+   "amountB": null,
+   "title": "The Dow fell about 1,500 points as Nvidia dropped more than 5% toward its 2026 low and AMD and Intel each lost about 7%.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "context",
+   "status": "closed",
+   "who": "US consumers, Federal Reserve",
+   "node": "fed",
+   "amountB": null,
+   "title": "November consumer prices fell 0.1% on cheaper gasoline, leaving annual inflation at 3.7%, while core inflation rose to 2.9%.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "context",
+   "status": "closed",
+   "who": "UnitedHealth",
+   "node": "healthco",
+   "amountB": null,
+   "title": "UnitedHealth fell about 3% on worries that proposed Medicare Advantage audit and star-rating changes will squeeze margins.",
+   "source": "TradingKey",
+   "url": "https://www.tradingkey.com/news/market-movers/262344583-market-movers-unh-20261210"
   },
   {
    "date": "2026-12-09",
@@ -565,6 +598,28 @@
    "title": "SpaceX shares slipped about 2% as Tesla's roughly $2.9B SpaceX stake unlocks this month, while Musk stays locked up until June.",
    "source": "24/7 Wall St.",
    "url": "https://247wallst.com/investing/2026/12/09/elon-musk-must-wait-until-june-to-sell-spacex-shares-but-teslas-2-9-billion-stake-unlocks-this-month-spacex-is-down-2-as-bnp-paribas-exane-sees-25-downside/"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "stress",
+   "status": "closed",
+   "who": "Nscale, Anthropic, Nvidia",
+   "node": "cloud",
+   "amountB": null,
+   "title": "Nscale paused building its West Virginia campus for Anthropic's $45B compute deal until financing closes, expected in early 2027, after delays in an Nvidia credit backstop.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "context",
+   "status": "closed",
+   "who": "Federal Reserve",
+   "node": "fed",
+   "amountB": null,
+   "title": "Fed officials' median projection for end-2027 rose to 4.6%, implying about two more quarter-point hikes next year.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
   },
   {
    "date": "2026-12-08",
@@ -655,6 +710,17 @@
    "url": "https://journalarta.com/en/2026/12/07/eli-lilly-could-test-1443-50-high-after-2-38-advance"
   },
   {
+   "date": "2026-12-07",
+   "kind": "context",
+   "status": "closed",
+   "who": "Oracle",
+   "node": "cloud",
+   "amountB": null,
+   "title": "Oracle set its fiscal second-quarter results for Dec 14, with investors watching capex of $90-95B for the year and its OpenAI-heavy backlog.",
+   "source": "Stock Titan",
+   "url": "https://www.stocktitan.net/news/ORCL/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-l6uhr7b1tkes.html"
+  },
+  {
    "date": "2026-12-06",
    "kind": "stress",
    "status": "closed",
@@ -730,251 +796,158 @@
    "title": "Oracle fell to its lowest since 2023 after a report that OpenAI ended November about 20% short of its internal revenue target.",
    "source": "Proactive Investors",
    "url": "https://www.proactiveinvestors.com/companies/news/1103003/oracle-shares-slide-as-openai-revenue-concerns-revive-fears-over-ai-spending-1103003.html"
-  },
-  {
-   "date": "2026-12-04",
-   "kind": "context",
-   "status": "closed",
-   "who": "US consumers",
-   "node": "citizens",
-   "amountB": null,
-   "title": "Preliminary December consumer sentiment rose to 55.7 from 51.5, the best since February, as one-year inflation expectations eased to 3.5%.",
-   "source": "Market Review",
-   "url": "https://www.marketreview.com/news/us-consumer-sentiment-december-2026/"
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "stress",
-   "status": "closed",
-   "who": "Nvidia",
-   "node": "nvidia",
-   "amountB": null,
-   "title": "Jensen Huang testified at a public Senate Banking hearing on China chip export controls, where Senator Warren accused him of misleading investors.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "context",
-   "status": "closed",
-   "who": "Federal Reserve",
-   "node": "fed",
-   "amountB": null,
-   "title": "Treasury yields eased as traders priced about a 95% chance of a quarter-point Fed hike on Dec 9 and awaited Friday's jobs report.",
-   "source": "CNBC",
-   "url": "https://cnbc.com/2026/12/03/treasury-yields-bonds-fed.html"
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "context",
-   "status": "reported",
-   "who": "Tesla, SpaceX",
-   "node": "tesla",
-   "amountB": null,
-   "title": "Prediction-market odds of a Tesla-SpaceX merger passed 75% as reports say both teams aim to finish an all-stock deal before Christmas.",
-   "source": "The Motley Fool",
-   "url": "https://www.fool.com/investing/2026/12/03/tesla-spacex-merger-odds-on-kalshi-top-75-here-s-why-investors-might-love-it/"
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "context",
-   "status": "closed",
-   "who": "Toyota, Hyundai, Ford",
-   "node": "autos",
-   "amountB": null,
-   "title": "Toyota's November US sales fell 8.1% and industry sales dropped about 6% from a year ago, which Cox tied partly to higher loan rates.",
-   "source": "Dealership Guy",
-   "url": "https://news.dealershipguy.com/p/hyundai-toyota-ford-see-sales-slip-in-november"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "credit",
-   "status": "reported",
-   "who": "CoreWeave, Meta",
-   "node": "cloud",
-   "amountB": 4.3,
-   "title": "CoreWeave's $4.3B GPU loan backed by its Meta contract drew more than $8B of orders, showing lenders still fund contract-backed AI debt.",
-   "source": "Quartz",
-   "url": "https://qz.com/coreweave-ai-chip-loan-orders-meta-120226"
   }
  ],
  "analysis": {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "nodes": {
    "nvidia": {
-    "tone": 28,
-    "news": "Nvidia filed its delayed 10-Q late on Dec 9, after falling 7.8% on Dec 4; the filing warned of possible material fines and the reaction was muted. Probes of Jensen Huang continue.",
-    "pros": [
-     "The delayed 10-Q is now filed",
-     "Broadcom's strong AI results show chip demand"
-    ],
-    "cons": [
-     "Filing warns of possible material fines",
-     "DOJ and congressional probes continue"
-    ],
-    "weak": "Its share price now depends on governance and filing risk as much as chip demand."
+    "tone": 18,
+    "news": "Nvidia fell more than 5% on Dec 10 toward its 2026 low, a day after filing its delayed 10-Q, as the Dow lost about 1,500 points. Nscale's Anthropic site pause (Dec 9) was tied to a delayed Nvidia credit backstop, showing strain in Nvidia's financing role."
    },
    "labs": {
-    "tone": 22,
-    "news": "Guggenheim said doubts over OpenAI's commitments will linger until its next raise or IPO (Dec 8), with its $20B round still open at a cut valuation. Higher Fed rates make labs' debt costlier, and Anthropic's lock-up begins lifting Dec 15.",
+    "tone": 18,
+    "news": "Nscale paused its West Virginia campus for Anthropic's $45B compute deal until financing closes in early 2027 (Dec 9), and Anthropic can exit if capacity is late. OpenAI's cut $20B round is still open, Anthropic's lock-up begins lifting Dec 15, and the Fed now sees more hikes in 2027.",
     "pros": [
-     "Anthropic joins the Nasdaq-100 on Dec 21",
-     "OpenAI's round is still open with more time for backers"
+     "Anthropic is public and still has large compute deals",
+     "OpenAI's round remains open"
     ],
     "cons": [
-     "OpenAI's revenue miss weakens its compute commitments",
-     "Anthropic lock-up expiry from Dec 15 adds supply"
+     "Anthropic's Nscale capacity is delayed",
+     "Anthropic's lock-up begins lifting Dec 15"
     ],
-    "weak": "The labs' huge compute contracts rest on revenue growth that has now visibly slowed at OpenAI."
+    "weak": "The labs' compute plans depend on partners who now struggle to finance construction."
    },
    "bigtech": {
-    "tone": 38,
-    "news": "Broadcom's strong AI chip guidance on Dec 9 helps Big Tech's custom-chip plans, but the Fed's Dec 9 hike and a 10-year yield of 5.01% keep valuations under pressure after the Dec 4-7 AI sell-off."
+    "tone": 32,
+    "news": "Megacaps fell in the Dec 10 sell-off as the Dow dropped about 1,500 points after the Fed's hawkish Dec 9 hike. The 10-year yield is 4.92%, up 0.04 points in 30 days, and Big Tech capex near $725B for 2026 keeps free cash flow thin."
    },
    "cloud": {
-    "tone": 16,
-    "news": "Oracle and CoreWeave remain under pressure: CoreWeave disclosed $1.9B of deferred revenue becoming customer liabilities (Dec 8), Oracle's CDS is near a record, and the Fed's Dec 9 hike keeps floating-rate debt costly. The HY spread is 3.6%, up 0.18 points in 30 days.",
-    "cons": [
-     "OpenAI's revenue miss threatens Oracle's roughly $300B contract",
-     "Neocloud capex forecasts cut 40%"
-    ],
+    "tone": 12,
+    "news": "Nscale paused a major Anthropic data center for lack of financing (Dec 9), and the HY spread jumped to 3.76%, up 0.46 points in 30 days and near its 1-year high. Oracle reports Dec 14 with $90-95B of capex planned and its CDS near a record.",
     "pros": [
-     "Contract-backed loans like CoreWeave's Meta deal still find buyers",
-     "The HY spread is still below its 3.77% November peak"
+     "Oracle's Dec 14 results can reassure with a $664B backlog",
+     "Contract-backed loans like CoreWeave's Meta deal still found buyers"
     ],
-    "weak": "Its debt-funded build-out depends on one customer whose revenue just fell short."
+    "cons": [
+     "Nscale paused a major Anthropic site for lack of financing",
+     "HY spread up 0.46 points in 30 days"
+    ],
+    "weak": "New AI data centers now stall when lenders or Nvidia backstops hesitate."
    },
    "citizens": {
     "tone": 38,
-    "news": "Grid demand is below last year (PJM -3.0%, ERCOT -1.4%, SRP in Phoenix -12.0%, lower 48 -1.1%), but household electricity is up 3.7% from a year ago and gas is $3.09, up $0.49 in 30 days. Dallas and Ozaukee, WI are 100% in drought, and a Fed hike pushes mortgage and card rates up."
+    "news": "Grid demand is below last year (PJM -3.1%, ERCOT -1.3%, SRP in Phoenix -12.9%, lower 48 -1.2%), but household electricity prices are up 3.7% from a year ago and Henry Hub gas is $3.09, up $0.49 in 30 days. Dallas and Ozaukee, WI are 100% in drought (Dallas worst), while November CPI cooled to 3.7% (Dec 10) and the 30-year mortgage rate is 7.23%."
    },
    "spacex": {
     "tone": 30,
-    "news": "SpaceX fell about 2% on Dec 9 as Tesla's roughly $2.9B stake unlocks this month and one analyst sees 25% downside; talks with Tesla ended Dec 7. Dallas is 100% in drought and local data-center pauses (Greensboro vote Dec 15) keep spreading."
+    "news": "No new Colossus news; SpaceX shares slipped after merger talks with Tesla ended (Dec 7) and Tesla's stake unlocks this month. Analysts say xAI may be Broadcom's new custom-chip customer, and Dallas remains 100% in drought."
    },
    "tesla": {
     "tone": 28,
-    "news": "Tesla fell about 10% on Dec 7 when SpaceX merger talks ended, and its roughly $2.9B SpaceX stake unlocks this month. Terafab cooperation continues and Megapack sales to SpaceX reached $480M in nine months.",
-    "cons": [
-     "Merger premium priced in by investors has vanished",
-     "AI stock sell-off weighs on its valuation"
-    ],
-    "pros": [
-     "Terafab chip venture with SpaceX continues",
-     "Rising power costs support Megapack demand"
-    ],
-    "weak": "Much of its recent gain was a bet on a merger that is now off."
+    "news": "Tesla is still digesting the end of SpaceX merger talks (Dec 7, down about 10%) and the AI sell-off on Dec 10. Its roughly $2.9B SpaceX stake unlocks this month, and power-price inflation of 3.7% supports Megapack demand."
    },
    "consumer": {
-    "tone": 40,
-    "news": "AI-stock selling (Dec 4-7) weighs on device makers, and proposed Section 301 tariffs of up to 40% on China and 35% on Vietnam threaten electronics, with comments due Jan 5. Sentiment rose to 55.7 in December, and imports from China are up 34% from a year ago as firms stock up."
+    "tone": 38,
+    "news": "Device makers fell with megacaps on Dec 10, and proposed tariffs of up to 40% on China remain open for comment until Jan 5. Imports from China are up 36% from a year ago as firms stock up, and November CPI eased to 3.7%."
    },
    "retail": {
-    "tone": 56,
-    "news": "Preliminary December sentiment rose to 55.7 (Dec 4), the best since February, after record Cyber Week online sales of $48.6B. October retail sales were up 6.8% from a year ago and e-commerce holds 17.9% of sales, though proposed tariffs cloud 2027 margins."
+    "tone": 54,
+    "news": "October retail sales were up 6.8% from a year ago and e-commerce holds 17.9% of sales after a record Cyber Week. Cooler November inflation (3.7%, Dec 10) and cheaper gasoline help holiday spending, though tariffs and higher rates cloud 2027."
    },
    "autos": {
     "tone": 28,
-    "news": "November sales fell about 6% from a year ago, and the Fed's Dec 9 hike keeps car-loan rates high; used-car prices are down 3.3%."
+    "news": "Vehicle sales ran at a 16.2M annual pace in November, flat from a year ago, as the Fed's Dec 9 hike keeps car-loan rates high. Used-car prices are down 3.3% and imports from Mexico are up 38% ahead of possible tariffs."
    },
    "fashion": {
     "tone": 40,
-    "news": "Apparel prices are up 3.5% from a year ago, and the proposed tariffs of up to 35% on Vietnam and 40% on China target the main clothing sources. Better December sentiment (55.7) helps holiday demand."
+    "news": "Apparel prices are up 3.8% from a year ago, and proposed tariffs of up to 35% on Vietnam and 40% on China target the main clothing sources. Cheaper gasoline (November CPI, Dec 10) frees some holiday spending."
    },
    "education": {
     "tone": 45,
     "news": "No notable news this week. Student loans stand at about $1.78T in the latest data."
    },
    "banks": {
-    "tone": 32,
-    "news": "A Fed hike to 4.00-4.25% on Dec 9 widens lending margins, but CoreWeave's disclosure of $1.9B deferred revenue turning into customer liabilities (Dec 8) and a 3.6% HY spread keep AI credit risk high. Card delinquency is 2.83%."
+    "tone": 30,
+    "news": "The HY spread jumped to 3.76%, up 0.46 points in 30 days, and Nscale's financing gap (Dec 9) shows lenders pulling back from AI builds. The Fed's hike to 4.00-4.25% widens lending margins, and card delinquency is 2.83%."
    },
    "fed": {
-    "tone": 20,
-    "news": "The Fed raised its target range a quarter point to 4.00-4.25% on Dec 9, unanimously, and signaled more tightening in 2027 with core inflation seen at 2.7%. Core PCE is 3.3% against the 2% goal, unemployment is 4.0% and the 30-year mortgage rate is 7.21%."
+    "tone": 22,
+    "news": "After raising its range to 4.00-4.25% on Dec 9, officials' median 2027 projection rose to 4.6%, implying two more hikes. November CPI was 3.7% with core at 2.9% (Dec 10); core PCE is 3.3% against the 2% goal, unemployment is 4.0% and the 30-year mortgage rate is 7.23%."
    },
    "chips": {
-    "tone": 44,
-    "news": "Broadcom beat on Dec 9 with AI chip sales up 245% to about $22.3B and lifted its fiscal 2027 AI outlook to $125B, easing some of the sector's sell-off fear. Nvidia's chip-index slump and AMD's drop from highs still weigh.",
-    "cons": [
-     "Chip stocks remain far below their highs",
-     "Rising rates pressure valuations"
-    ],
-    "pros": [
-     "Broadcom raised its AI revenue outlook to $125B",
-     "TSMC says it has no spare wafers"
-    ],
-    "weak": "Demand now hinges on AI customers whose funding is under question."
+    "tone": 32,
+    "news": "AMD and Intel fell about 7% on Dec 10 in a broad chip sell-off, undoing some of the lift from Broadcom's strong Dec 9 AI outlook. Analysts say xAI may be Broadcom's new custom-chip customer."
    },
    "power": {
-    "tone": 44,
-    "news": "PJM's auction is under way amid data-center cost fights, but grid demand is running 1-3% below last year. Gas is $3.09, up $0.49 in 30 days, and neocloud capex cuts could slow new power deals."
+    "tone": 42,
+    "news": "Data-center build pauses such as Nscale's 8GW campus (Dec 9) threaten future power deals, and grid demand runs 1-3% below last year. Gas is $3.09, up $0.49 in 30 days, and household electricity is up 3.7% from a year ago."
    },
    "healthco": {
-    "tone": 58,
-    "news": "Eli Lilly rose 2.38% to near a record on Dec 4 on new trial readouts and holds Innovation Day Dec 7, after raising 2026 revenue guidance. Medical-care prices are up 1.9% from a year ago, and healthcare is a haven from the AI sell-off."
+    "tone": 50,
+    "news": "UnitedHealth fell about 3% on Dec 10 on Medicare Advantage audit worries, and Eli Lilly slipped about 2.7% in the sell-off despite a new $30B buyback. Medical-care prices are up 1.9% from a year ago."
    },
    "industrials": {
-    "tone": 46,
-    "news": "No notable Boeing, Caterpillar or Lockheed news this week. Strong November ISM orders support equipment makers, but the 40% cut to neocloud capex forecasts (Dec 7) clouds data-center generator demand."
+    "tone": 42,
+    "news": "No notable Boeing, Caterpillar or Lockheed news. Paused data-center builds like Nscale's (Dec 9) cloud generator and turbine demand, and proposed tariffs raise input-cost risk."
    },
    "payments": {
-    "tone": 56,
-    "news": "Record Cyber Week card and buy-now-pay-later volume supports Visa and Mastercard, and sentiment improved to 55.7 (Dec 4). Card delinquency is steady at 2.83%."
+    "tone": 54,
+    "news": "Record Cyber Week card volume supports Visa and Mastercard, and cooler November inflation helps real spending. Card delinquency is steady at 2.83%."
    },
    "trade": {
     "tone": 26,
-    "news": "Proposed Section 301 tariffs of up to 35% on Vietnam and 20% or more on China stay open for comment until Jan 5, with no effective date set. Imports from Vietnam are up 61% and China 34% from a year ago as importers front-run."
+    "news": "Proposed Section 301 tariffs of up to 40% on China and 35% on Vietnam stay open for comment until Jan 5. Imports from Mexico are up 38% and China 36% from a year ago as importers front-run, while customs duties are down 18%."
    }
   },
   "flows": {
    "bigtech>nvidia": {
-    "tone": 28,
-    "news": "Nvidia's 7.8% drop (Dec 4) and Bloomberg Intelligence's trimmed Microsoft and Amazon capex outlooks (Dec 7) cloud hyperscaler chip budgets."
+    "tone": 26,
+    "news": "Nvidia's slide toward its 2026 low on Dec 10 and Big Tech's thin free cash flow cloud hyperscaler chip budgets."
    },
    "cloud>nvidia": {
-    "tone": 20,
-    "news": "Neocloud capex forecasts were cut 40% (Dec 7) and CoreWeave's liabilities add worry about debt-funded GPU orders."
+    "tone": 14,
+    "news": "Nscale's paused Anthropic campus (Dec 9) and a 3.76% HY spread mean fewer debt-funded GPU orders."
    },
    "nvidia>labs": {
-    "tone": 24,
-    "news": "OpenAI's revenue miss and stalled round make more Nvidia-linked lab funding harder to place."
+    "tone": 22,
+    "news": "No new Nvidia lab investments; OpenAI's round remains unclosed."
    },
    "nvidia>cloud": {
-    "tone": 22,
-    "news": "Nvidia's filing now done but fines warned; its CoreWeave backstop looks less sturdy as neocloud forecasts are cut."
+    "tone": 16,
+    "news": "A delayed Nvidia credit backstop left Nscale unable to finance its Anthropic site (Dec 9), showing limits to Nvidia's neocloud support."
    },
    "bigtech>labs": {
     "tone": 28,
-    "news": "Backers are still weighing OpenAI's $20B round after its reported revenue shortfall (Dec 3)."
+    "news": "Backers are still weighing OpenAI's cut $20B round; no new Big Tech lab funding this week."
    },
    "labs>bigtech": {
     "tone": 30,
-    "news": "OpenAI's slower revenue growth raises doubts about how fully it can pay for its Azure commitments."
+    "news": "Doubts about OpenAI's compute commitments linger, weighing on its Azure contracts."
    },
    "labs>cloud": {
     "tone": 14,
-    "news": "OpenAI's roughly $300B Oracle contract still looks shaky after its revenue miss and Guggenheim's Dec 8 warning."
+    "news": "Anthropic's $45B Nscale contract is on hold until financing closes (Dec 9), and Oracle's OpenAI-heavy backlog faces scrutiny at its Dec 14 results."
    },
    "bigtech>cloud": {
     "tone": 30,
-    "news": "No new Microsoft neocloud rentals, and Bloomberg Intelligence cut neocloud capex forecasts 40% (Dec 7)."
+    "news": "No new Microsoft neocloud rentals as neocloud capex forecasts are cut."
    },
    "cloud>citizens": {
-    "tone": 32,
-    "news": "Household electricity is up 3.7% from a year ago, PJM's auction is under way amid cost fights, and Dallas and Ozaukee hubs are 100% in drought."
+    "tone": 36,
+    "news": "Household electricity is up 3.7% from a year ago and Dallas and Ozaukee hubs are 100% in drought, though paused builds like Nscale's ease some future grid load."
    },
    "spacex>nvidia": {
-    "tone": 32,
-    "news": "No new Colossus GPU orders reported; SpaceX shares fell 2% on Dec 9 as the Tesla stake unlocks."
+    "tone": 34,
+    "news": "No new Colossus GPU orders; xAI may be turning to Broadcom custom chips, analysts say."
    },
    "spacex>citizens": {
-    "tone": 34,
-    "news": "No new Memphis turbine news, but local data-center pauses over water and power are spreading (Greensboro vote Dec 15)."
+    "tone": 36,
+    "news": "No new Memphis turbine news; local pauses over water and power continue (Greensboro vote Dec 15)."
    },
    "tesla>spacex": {
-    "tone": 28,
-    "news": "Tesla's roughly $2.9B SpaceX stake unlocks this month while merger talks are over and SpaceX fell 2% on Dec 9."
+    "tone": 30,
+    "news": "Tesla's roughly $2.9B SpaceX stake unlocks this month after merger talks ended Dec 7."
    },
    "tesla>nvidia": {
     "tone": 40,
@@ -982,31 +955,31 @@
    },
    "citizens>tesla": {
     "tone": 52,
-    "news": "Rising capacity costs in PJM and 5.4% power inflation keep utilities interested in grid batteries."
+    "news": "Electricity prices up 3.7% from a year ago keep utilities interested in grid batteries."
    },
    "citizens>retail": {
-    "tone": 58,
-    "news": "Sentiment rose to 55.7 in December after record Cyber Week sales, and October retail sales were up 6.8% from a year ago."
+    "tone": 56,
+    "news": "Retail sales are up 6.8% from a year ago and cooler November inflation (Dec 10) supports holiday spending."
    },
    "citizens>autos": {
-    "tone": 28,
-    "news": "November sales fell about 6% from a year ago as loan rates rise."
+    "tone": 30,
+    "news": "Sales are flat at a 16.2M pace as the Fed's hike keeps loan rates high."
    },
    "citizens>fashion": {
     "tone": 42,
-    "news": "Apparel prices are up 3.5% from a year ago; better sentiment helps holiday clothing demand."
+    "news": "Apparel prices are up 3.8% from a year ago; cheaper gasoline helps holiday clothing budgets."
    },
    "citizens>education": {
     "tone": 45,
     "news": "No notable news this week."
    },
    "citizens>consumer": {
-    "tone": 46,
-    "news": "Improved sentiment supports holiday device buying, but tariff risk looms."
+    "tone": 44,
+    "news": "Holiday device demand holds up, but tariffs and the tech sell-off loom."
    },
    "retail>bigtech": {
-    "tone": 56,
-    "news": "Strong holiday traffic supports retailers' cloud and ad spending with Amazon and Google."
+    "tone": 54,
+    "news": "Holiday traffic supports retailers' cloud and ad spending with Amazon and Google."
    },
    "bigtech>consumer": {
     "tone": 50,
@@ -1014,19 +987,19 @@
    },
    "autos>nvidia": {
     "tone": 34,
-    "news": "Falling November car sales and Nvidia's turmoil limit carmakers' AI chip spending."
+    "news": "Flat car sales and Nvidia's slide limit carmakers' AI chip spending."
    },
    "banks>cloud": {
-    "tone": 20,
-    "news": "CoreWeave's $1.9B deferred revenue turning into customer liabilities (Dec 8) and Oracle's record CDS make data-center lending riskier."
+    "tone": 16,
+    "news": "Nscale could not close financing for its Anthropic site (Dec 9) and the HY spread jumped 0.46 points in 30 days."
    },
    "banks>labs": {
-    "tone": 24,
-    "news": "Guggenheim's Dec 8 warning on OpenAI's commitments raises the price of any lab loans."
+    "tone": 22,
+    "news": "Lenders' pullback from AI builds raises the cost of chip financing for labs."
    },
    "banks>citizens": {
     "tone": 42,
-    "news": "Card delinquency is 2.83% and consumer credit is up 3% from a year ago; a hike would raise card rates."
+    "news": "Card delinquency is 2.83% and consumer credit is up 2.9% from a year ago; the Fed's hike lifts card rates."
    },
    "education>labs": {
     "tone": 46,
@@ -1037,76 +1010,76 @@
     "news": "Brands lean on holiday promotions through retailers as tariff costs loom."
    },
    "fed>banks": {
-    "tone": 24,
-    "news": "The Dec 9 hike to 4.00-4.25% is done, with more tightening signaled for 2027; fed funds are 3.89% heading to the new range."
+    "tone": 28,
+    "news": "The Fed raised to 4.00-4.25% on Dec 9 and projects about two more hikes in 2027."
    },
    "fed>citizens": {
-    "tone": 22,
-    "news": "The 30-year mortgage rate is 7.21%, and the Dec 9 hike plus signaled 2027 tightening pushes card and car rates up."
+    "tone": 26,
+    "news": "The 30-year mortgage rate is 7.23% and the Dec 9 hike pushes card and car rates higher."
    },
    "fed>cloud": {
-    "tone": 16,
-    "news": "The Dec 9 hike keeps floating-rate data-center debt costly with the HY spread at 3.6%."
+    "tone": 14,
+    "news": "Higher-for-longer rates and a 3.76% HY spread make floating-rate data-center debt costlier."
    },
    "fed>labs": {
     "tone": 22,
-    "news": "The hike and signaled tightening add to the cost of debt that cash-burning labs need."
+    "news": "More 2027 hikes in the Fed's projections raise the cost of the labs' debt."
    },
    "fed>bigtech": {
-    "tone": 32,
-    "news": "The 10-year yield is 5.01% after the Dec 9 hike, still weighing on tech valuations."
+    "tone": 30,
+    "news": "The hawkish Dec 9 hike fed the Dec 10 sell-off; the 10-year yield is 4.92%."
    },
    "fed>autos": {
-    "tone": 24,
-    "news": "A higher policy rate keeps auto loans expensive as November sales fell about 6%."
+    "tone": 26,
+    "news": "The Dec 9 hike keeps auto loans expensive."
    },
    "citizens>fed": {
-    "tone": 34,
-    "news": "November payrolls fell 6,000 and unemployment is 4.0%, yet inflation kept the Fed hiking on Dec 9."
+    "tone": 36,
+    "news": "November CPI cooled to 3.7% with core at 2.9% (Dec 10), and unemployment is 4.0%."
    },
    "trade>fed": {
-    "tone": 24,
-    "news": "Proposed tariffs of 20% or more on China add inflation risk with core PCE at 3.3% and a 2027 core forecast of 2.7%."
+    "tone": 26,
+    "news": "Proposed tariffs of up to 40% on China add inflation risk with core PCE at 3.3%."
    },
    "chips>nvidia": {
-    "tone": 42,
-    "news": "Broadcom's strong Dec 9 AI results and TSMC's sold-out wafers ease some of the chip-chain fear after the Dec 4 rout."
+    "tone": 28,
+    "news": "The Dec 10 chip sell-off hit Nvidia's supply chain, though TSMC still reports no spare wafers."
    },
    "labs>chips": {
-    "tone": 26,
-    "news": "No new lab chip deals, and AMD fell about 10% more premarket Dec 7 on AI doubts."
+    "tone": 30,
+    "news": "No new lab chip deals; AMD fell about 7% on Dec 10."
    },
    "bigtech>chips": {
-    "tone": 48,
-    "news": "Broadcom, Big Tech's custom-chip partner, beat on Dec 9 and raised its fiscal 2027 AI revenue outlook to $125B."
+    "tone": 50,
+    "news": "Broadcom's Dec 9 outlook of $125B fiscal 2027 AI revenue shows Big Tech custom-chip demand holding up."
    },
    "bigtech>power": {
     "tone": 44,
-    "news": "No new Big Tech power deals as PJM's auction, opening Dec 9, draws fire over data-center costs."
+    "news": "No new Big Tech power deals this week."
    },
    "power>cloud": {
     "tone": 36,
-    "news": "Local pauses (Greensboro vote Dec 15, Denton) and PJM capacity costs slow new data-center hookups."
+    "news": "Financing pauses like Nscale's 8GW West Virginia site slow new data-center power hookups."
    },
    "power>citizens": {
-    "tone": 30,
-    "news": "Household electricity is up 5.4% from a year ago, gas is up $0.72 in 30 days, and PJM's auction may clear at the cap again."
+    "tone": 34,
+    "news": "Household electricity is up 3.7% from a year ago and gas is up $0.49 in 30 days."
    },
    "citizens>healthco": {
-    "tone": 52,
-    "news": "Medical-care prices are up 1.9% from a year ago; Lilly's raised guidance reflects strong drug demand."
+    "tone": 48,
+    "news": "Medical-care prices are up 1.9%; UnitedHealth fell on Medicare Advantage audit worries (Dec 10)."
    },
    "cloud>industrials": {
     "tone": 36,
-    "news": "The 40% cut to neocloud capex forecasts (Dec 7) threatens future generator orders."
+    "news": "Paused data-center builds threaten generator orders."
    },
    "trade>industrials": {
     "tone": 36,
     "news": "Proposed Section 301 tariffs raise input-cost risk for manufacturers."
    },
    "citizens>payments": {
-    "tone": 58,
-    "news": "Record Cyber Week card and BNPL spending and better sentiment support payment volumes."
+    "tone": 56,
+    "news": "Holiday card spending and cooler inflation support payment volumes."
    },
    "payments>banks": {
     "tone": 52,
@@ -1114,14 +1087,14 @@
    },
    "trade>retail": {
     "tone": 32,
-    "news": "Imports from China are up 34% and from Vietnam 61% as retailers stock up before the proposed tariffs."
+    "news": "Imports from China are up 36% and Mexico 38% as retailers stock up before the proposed tariffs."
    },
    "trade>fashion": {
     "tone": 30,
     "news": "Proposed tariffs of up to 35% on Vietnam and 40% on China target major clothing sources."
    },
    "trade>autos": {
-    "tone": 36,
+    "tone": 34,
     "news": "Mexico is still undecided under the Section 301 action, leaving auto supply chains in limbo."
    },
    "trade>consumer": {
@@ -1131,19 +1104,15 @@
   }
  },
  "energy": {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "grid": {
    "ERCO": {
     "name": "ERCOT (Texas)",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "unit": "GW (daily average)",
-    "avg28": 50.85,
-    "yoy": -0.0144,
+    "avg28": 50.95,
+    "yoy": -0.0128,
     "hist": [
-     [
-      "2026-09-11",
-      70.76
-     ],
      [
       "2026-09-12",
       71.57
@@ -1499,20 +1468,20 @@
      [
       "2026-12-09",
       51.63
+     ],
+     [
+      "2026-12-10",
+      52.33
      ]
     ]
    },
    "PJM": {
     "name": "PJM (Mid-Atlantic, incl. Northern Virginia)",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "unit": "GW (daily average)",
-    "avg28": 93.23,
-    "yoy": -0.0299,
+    "avg28": 93.56,
+    "yoy": -0.0315,
     "hist": [
-     [
-      "2026-09-11",
-      107.32
-     ],
      [
       "2026-09-12",
       100.23
@@ -1868,20 +1837,20 @@
      [
       "2026-12-09",
       101.23
+     ],
+     [
+      "2026-12-10",
+      99.96
      ]
     ]
    },
    "SRP": {
     "name": "SRP (Phoenix area, Arizona)",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "unit": "GW (daily average)",
-    "avg28": 2.93,
-    "yoy": -0.12,
+    "avg28": 2.9,
+    "yoy": -0.1289,
     "hist": [
-     [
-      "2026-09-11",
-      5.23
-     ],
      [
       "2026-09-12",
       4.98
@@ -2237,20 +2206,20 @@
      [
       "2026-12-09",
       2.4
+     ],
+     [
+      "2026-12-10",
+      2.93
      ]
     ]
    },
    "US48": {
     "name": "Lower 48 states",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "unit": "GW (daily average)",
-    "avg28": 462.24,
-    "yoy": -0.0114,
+    "avg28": 463.55,
+    "yoy": -0.0117,
     "hist": [
-     [
-      "2026-09-11",
-      572.17
-     ],
      [
       "2026-09-12",
       543.32
@@ -2569,7 +2538,7 @@
      ],
      [
       "2026-11-30",
-      473.62
+      473.64
      ],
      [
       "2026-12-01",
@@ -2581,11 +2550,11 @@
      ],
      [
       "2026-12-03",
-      476.34
+      477.25
      ],
      [
       "2026-12-04",
-      466.8
+      466.83
      ],
      [
       "2026-12-05",
@@ -2601,11 +2570,15 @@
      ],
      [
       "2026-12-08",
-      489.0
+      489.01
      ],
      [
       "2026-12-09",
-      486.63
+      486.73
+     ],
+     [
+      "2026-12-10",
+      485.86
      ]
     ]
    }
@@ -7407,152 +7380,152 @@
    "id": "DFF",
    "label": "Effective federal funds rate, %",
    "value": 3.89,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "yoy": 0.0687,
    "chg1y": 0.25,
    "hist": [
     [
-     "2026-04-07",
+     "2026-04-08",
      3.64
     ],
     [
-     "2026-04-14",
+     "2026-04-15",
      3.64
     ],
     [
-     "2026-04-21",
+     "2026-04-22",
      3.64
     ],
     [
-     "2026-04-28",
+     "2026-04-29",
      3.64
     ],
     [
-     "2026-05-05",
+     "2026-05-06",
      3.64
     ],
     [
-     "2026-05-12",
+     "2026-05-13",
      3.63
     ],
     [
-     "2026-05-19",
+     "2026-05-20",
      3.62
     ],
     [
-     "2026-05-26",
+     "2026-05-27",
      3.62
     ],
     [
-     "2026-06-02",
+     "2026-06-03",
      3.62
     ],
     [
-     "2026-06-09",
+     "2026-06-10",
      3.62
     ],
     [
-     "2026-06-16",
+     "2026-06-17",
      3.63
     ],
     [
-     "2026-06-23",
+     "2026-06-24",
      3.63
     ],
     [
-     "2026-06-30",
+     "2026-07-01",
      3.63
     ],
     [
-     "2026-07-07",
+     "2026-07-08",
+     3.62
+    ],
+    [
+     "2026-07-15",
      3.63
     ],
     [
-     "2026-07-14",
+     "2026-07-22",
      3.63
     ],
     [
-     "2026-07-21",
+     "2026-07-29",
      3.63
     ],
     [
-     "2026-07-28",
+     "2026-08-05",
      3.63
     ],
     [
-     "2026-08-04",
+     "2026-08-12",
      3.63
     ],
     [
-     "2026-08-11",
+     "2026-08-19",
      3.63
     ],
     [
-     "2026-08-18",
+     "2026-08-26",
      3.63
     ],
     [
-     "2026-08-25",
+     "2026-09-02",
      3.63
     ],
     [
-     "2026-09-01",
+     "2026-09-09",
      3.63
     ],
     [
-     "2026-09-08",
+     "2026-09-16",
      3.63
     ],
     [
-     "2026-09-15",
-     3.63
-    ],
-    [
-     "2026-09-22",
+     "2026-09-23",
      3.88
     ],
     [
-     "2026-09-29",
+     "2026-09-30",
      3.88
     ],
     [
-     "2026-10-06",
+     "2026-10-07",
      3.88
     ],
     [
-     "2026-10-13",
+     "2026-10-14",
      3.88
     ],
     [
-     "2026-10-20",
+     "2026-10-21",
      3.88
     ],
     [
-     "2026-10-27",
+     "2026-10-28",
      3.88
     ],
     [
-     "2026-11-03",
+     "2026-11-04",
      3.88
     ],
     [
-     "2026-11-10",
+     "2026-11-11",
      3.88
     ],
     [
-     "2026-11-17",
+     "2026-11-18",
      3.88
     ],
     [
-     "2026-11-24",
+     "2026-11-25",
      3.88
     ],
     [
-     "2026-12-01",
+     "2026-12-02",
      3.89
     ],
     [
-     "2026-12-08",
+     "2026-12-09",
      3.89
     ]
    ],
@@ -7561,154 +7534,154 @@
   "targetUpper": {
    "id": "DFEDTARU",
    "label": "Federal funds target range, upper limit, %",
-   "value": 4.0,
-   "date": "2026-12-09",
-   "yoy": 0.0667,
-   "chg1y": 0.25,
+   "value": 4.25,
+   "date": "2026-12-11",
+   "yoy": 0.1333,
+   "chg1y": 0.5,
    "hist": [
     [
-     "2026-04-08",
+     "2026-04-10",
      3.75
     ],
     [
-     "2026-04-15",
+     "2026-04-17",
      3.75
     ],
     [
-     "2026-04-22",
+     "2026-04-24",
      3.75
     ],
     [
-     "2026-04-29",
+     "2026-05-01",
      3.75
     ],
     [
-     "2026-05-06",
+     "2026-05-08",
      3.75
     ],
     [
-     "2026-05-13",
+     "2026-05-15",
      3.75
     ],
     [
-     "2026-05-20",
+     "2026-05-22",
      3.75
     ],
     [
-     "2026-05-27",
+     "2026-05-29",
      3.75
     ],
     [
-     "2026-06-03",
+     "2026-06-05",
      3.75
     ],
     [
-     "2026-06-10",
+     "2026-06-12",
      3.75
     ],
     [
-     "2026-06-17",
+     "2026-06-19",
      3.75
     ],
     [
-     "2026-06-24",
+     "2026-06-26",
      3.75
     ],
     [
-     "2026-07-01",
+     "2026-07-03",
      3.75
     ],
     [
-     "2026-07-08",
+     "2026-07-10",
      3.75
     ],
     [
-     "2026-07-15",
+     "2026-07-17",
      3.75
     ],
     [
-     "2026-07-22",
+     "2026-07-24",
      3.75
     ],
     [
-     "2026-07-29",
+     "2026-07-31",
      3.75
     ],
     [
-     "2026-08-05",
+     "2026-08-07",
      3.75
     ],
     [
-     "2026-08-12",
+     "2026-08-14",
      3.75
     ],
     [
-     "2026-08-19",
+     "2026-08-21",
      3.75
     ],
     [
-     "2026-08-26",
+     "2026-08-28",
      3.75
     ],
     [
-     "2026-09-02",
+     "2026-09-04",
      3.75
     ],
     [
-     "2026-09-09",
+     "2026-09-11",
      3.75
     ],
     [
-     "2026-09-16",
-     3.75
-    ],
-    [
-     "2026-09-23",
+     "2026-09-18",
      4.0
     ],
     [
-     "2026-09-30",
+     "2026-09-25",
      4.0
     ],
     [
-     "2026-10-07",
+     "2026-10-02",
      4.0
     ],
     [
-     "2026-10-14",
+     "2026-10-09",
      4.0
     ],
     [
-     "2026-10-21",
+     "2026-10-16",
      4.0
     ],
     [
-     "2026-10-28",
+     "2026-10-23",
      4.0
     ],
     [
-     "2026-11-04",
+     "2026-10-30",
      4.0
     ],
     [
-     "2026-11-11",
+     "2026-11-06",
      4.0
     ],
     [
-     "2026-11-18",
+     "2026-11-13",
      4.0
     ],
     [
-     "2026-11-25",
+     "2026-11-20",
      4.0
     ],
     [
-     "2026-12-02",
+     "2026-11-27",
      4.0
     ],
     [
-     "2026-12-09",
+     "2026-12-04",
      4.0
+    ],
+    [
+     "2026-12-11",
+     4.25
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/DFEDTARU"
@@ -7716,154 +7689,154 @@
   "targetLower": {
    "id": "DFEDTARL",
    "label": "Federal funds target range, lower limit, %",
-   "value": 3.75,
-   "date": "2026-12-09",
-   "yoy": 0.0714,
-   "chg1y": 0.25,
+   "value": 4.0,
+   "date": "2026-12-11",
+   "yoy": 0.1429,
+   "chg1y": 0.5,
    "hist": [
     [
-     "2026-04-08",
+     "2026-04-10",
      3.5
     ],
     [
-     "2026-04-15",
+     "2026-04-17",
      3.5
     ],
     [
-     "2026-04-22",
+     "2026-04-24",
      3.5
     ],
     [
-     "2026-04-29",
+     "2026-05-01",
      3.5
     ],
     [
-     "2026-05-06",
+     "2026-05-08",
      3.5
     ],
     [
-     "2026-05-13",
+     "2026-05-15",
      3.5
     ],
     [
-     "2026-05-20",
+     "2026-05-22",
      3.5
     ],
     [
-     "2026-05-27",
+     "2026-05-29",
      3.5
     ],
     [
-     "2026-06-03",
+     "2026-06-05",
      3.5
     ],
     [
-     "2026-06-10",
+     "2026-06-12",
      3.5
     ],
     [
-     "2026-06-17",
+     "2026-06-19",
      3.5
     ],
     [
-     "2026-06-24",
+     "2026-06-26",
      3.5
     ],
     [
-     "2026-07-01",
+     "2026-07-03",
      3.5
     ],
     [
-     "2026-07-08",
+     "2026-07-10",
      3.5
     ],
     [
-     "2026-07-15",
+     "2026-07-17",
      3.5
     ],
     [
-     "2026-07-22",
+     "2026-07-24",
      3.5
     ],
     [
-     "2026-07-29",
+     "2026-07-31",
      3.5
     ],
     [
-     "2026-08-05",
+     "2026-08-07",
      3.5
     ],
     [
-     "2026-08-12",
+     "2026-08-14",
      3.5
     ],
     [
-     "2026-08-19",
+     "2026-08-21",
      3.5
     ],
     [
-     "2026-08-26",
+     "2026-08-28",
      3.5
     ],
     [
-     "2026-09-02",
+     "2026-09-04",
      3.5
     ],
     [
-     "2026-09-09",
+     "2026-09-11",
      3.5
     ],
     [
-     "2026-09-16",
-     3.5
-    ],
-    [
-     "2026-09-23",
+     "2026-09-18",
      3.75
     ],
     [
-     "2026-09-30",
+     "2026-09-25",
      3.75
     ],
     [
-     "2026-10-07",
+     "2026-10-02",
      3.75
     ],
     [
-     "2026-10-14",
+     "2026-10-09",
      3.75
     ],
     [
-     "2026-10-21",
+     "2026-10-16",
      3.75
     ],
     [
-     "2026-10-28",
+     "2026-10-23",
      3.75
     ],
     [
-     "2026-11-04",
+     "2026-10-30",
      3.75
     ],
     [
-     "2026-11-11",
+     "2026-11-06",
      3.75
     ],
     [
-     "2026-11-18",
+     "2026-11-13",
      3.75
     ],
     [
-     "2026-11-25",
+     "2026-11-20",
      3.75
     ],
     [
-     "2026-12-02",
+     "2026-11-27",
      3.75
     ],
     [
-     "2026-12-09",
+     "2026-12-04",
      3.75
+    ],
+    [
+     "2026-12-11",
+     4.0
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/DFEDTARL"
@@ -7871,154 +7844,154 @@
   "balance": {
    "id": "WALCL",
    "label": "Federal Reserve total assets, $M (weekly)",
-   "value": 6737773.0,
-   "date": "2026-12-02",
-   "yoy": 0.0309,
-   "chg1y": 201992.0,
+   "value": 6743107.0,
+   "date": "2026-12-09",
+   "yoy": 0.0312,
+   "chg1y": 203804.0,
    "hist": [
     [
-     "2025-07-30",
-     6642578.0
+     "2025-08-06",
+     6640843.0
     ],
     [
-     "2025-08-13",
-     6643615.0
+     "2025-08-20",
+     6618415.0
     ],
     [
-     "2025-08-27",
-     6603384.0
+     "2025-09-03",
+     6602071.0
     ],
     [
-     "2025-09-10",
-     6605962.0
+     "2025-09-17",
+     6608597.0
     ],
     [
-     "2025-09-24",
-     6608395.0
+     "2025-10-01",
+     6587119.0
     ],
     [
-     "2025-10-08",
-     6590815.0
+     "2025-10-15",
+     6596454.0
     ],
     [
-     "2025-10-22",
-     6589533.0
+     "2025-10-29",
+     6587034.0
     ],
     [
-     "2025-11-05",
-     6572732.0
+     "2025-11-12",
+     6580462.0
     ],
     [
-     "2025-11-19",
-     6555283.0
+     "2025-11-26",
+     6552419.0
     ],
     [
-     "2025-12-03",
-     6535781.0
+     "2025-12-10",
+     6539303.0
     ],
     [
-     "2025-12-17",
-     6556861.0
+     "2025-12-24",
+     6581231.0
     ],
     [
-     "2025-12-31",
-     6640618.0
+     "2026-01-07",
+     6573602.0
     ],
     [
-     "2026-01-14",
-     6581700.0
+     "2026-01-21",
+     6584580.0
     ],
     [
-     "2026-01-28",
-     6587568.0
+     "2026-02-04",
+     6605909.0
     ],
     [
-     "2026-02-11",
-     6622382.0
+     "2026-02-18",
+     6613395.0
     ],
     [
-     "2026-02-25",
-     6613797.0
+     "2026-03-04",
+     6628894.0
     ],
     [
-     "2026-03-11",
-     6646344.0
+     "2026-03-18",
+     6655939.0
     ],
     [
-     "2026-03-25",
-     6657161.0
+     "2026-04-01",
+     6675344.0
     ],
     [
-     "2026-04-08",
-     6693871.0
+     "2026-04-15",
+     6705696.0
     ],
     [
-     "2026-04-22",
-     6707419.0
+     "2026-04-29",
+     6699950.0
     ],
     [
-     "2026-05-06",
-     6709505.0
+     "2026-05-13",
+     6728502.0
     ],
     [
-     "2026-05-20",
-     6713643.0
+     "2026-05-27",
+     6704383.0
     ],
     [
-     "2026-06-03",
-     6711495.0
+     "2026-06-10",
+     6725397.0
     ],
     [
-     "2026-06-17",
-     6736424.0
+     "2026-06-24",
+     6735645.0
     ],
     [
-     "2026-07-01",
-     6724564.0
+     "2026-07-08",
+     6735609.0
     ],
     [
-     "2026-07-15",
-     6743028.0
+     "2026-07-22",
+     6747378.0
     ],
     [
-     "2026-07-29",
-     6738190.0
+     "2026-08-05",
+     6748567.0
     ],
     [
-     "2026-08-12",
-     6759955.0
+     "2026-08-19",
+     6745699.0
     ],
     [
-     "2026-08-26",
-     6730912.0
+     "2026-09-02",
+     6737204.0
     ],
     [
-     "2026-09-09",
-     6740619.0
+     "2026-09-16",
+     6746548.0
     ],
     [
-     "2026-09-23",
-     6747704.0
+     "2026-09-30",
+     6743031.0
     ],
     [
-     "2026-10-07",
-     6747560.0
+     "2026-10-14",
+     6755639.0
     ],
     [
-     "2026-10-21",
-     6753604.0
+     "2026-10-28",
+     6745635.0
     ],
     [
-     "2026-11-04",
-     6748145.0
+     "2026-11-11",
+     6758867.0
     ],
     [
-     "2026-11-18",
-     6741452.0
+     "2026-11-25",
+     6732044.0
     ],
     [
-     "2026-12-02",
-     6737773.0
+     "2026-12-09",
+     6743107.0
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/WALCL"
@@ -8181,154 +8154,154 @@
   "mortgage": {
    "id": "MORTGAGE30US",
    "label": "30-year fixed mortgage rate, % (weekly)",
-   "value": 7.21,
-   "date": "2026-12-03",
-   "yoy": 0.1648,
-   "chg1y": 1.02,
+   "value": 7.23,
+   "date": "2026-12-10",
+   "yoy": 0.1624,
+   "chg1y": 1.01,
    "hist": [
     [
-     "2025-07-31",
-     6.72
+     "2025-08-07",
+     6.63
     ],
     [
-     "2025-08-14",
+     "2025-08-21",
      6.58
     ],
     [
-     "2025-08-28",
-     6.56
+     "2025-09-04",
+     6.5
     ],
     [
-     "2025-09-11",
-     6.35
-    ],
-    [
-     "2025-09-25",
-     6.3
-    ],
-    [
-     "2025-10-09",
-     6.3
-    ],
-    [
-     "2025-10-23",
-     6.19
-    ],
-    [
-     "2025-11-06",
-     6.22
-    ],
-    [
-     "2025-11-20",
+     "2025-09-18",
      6.26
     ],
     [
-     "2025-12-04",
-     6.19
+     "2025-10-02",
+     6.34
     ],
     [
-     "2025-12-18",
-     6.21
+     "2025-10-16",
+     6.27
     ],
     [
-     "2025-12-31",
-     6.15
+     "2025-10-30",
+     6.17
     ],
     [
-     "2026-01-15",
-     6.06
+     "2025-11-13",
+     6.24
     ],
     [
-     "2026-01-29",
-     6.1
-    ],
-    [
-     "2026-02-12",
-     6.09
-    ],
-    [
-     "2026-02-26",
-     5.98
-    ],
-    [
-     "2026-03-12",
-     6.11
-    ],
-    [
-     "2026-03-26",
-     6.38
-    ],
-    [
-     "2026-04-09",
-     6.37
-    ],
-    [
-     "2026-04-23",
+     "2025-11-26",
      6.23
     ],
     [
-     "2026-05-07",
-     6.37
+     "2025-12-11",
+     6.22
     ],
     [
-     "2026-05-21",
-     6.51
+     "2025-12-24",
+     6.18
     ],
     [
-     "2026-06-04",
-     6.48
+     "2026-01-08",
+     6.16
     ],
     [
-     "2026-06-18",
-     6.47
+     "2026-01-22",
+     6.09
     ],
     [
-     "2026-07-02",
-     6.43
+     "2026-02-05",
+     6.11
     ],
     [
-     "2026-07-16",
-     6.55
+     "2026-02-19",
+     6.01
     ],
     [
-     "2026-07-30",
-     6.66
+     "2026-03-05",
+     6.0
     ],
     [
-     "2026-08-13",
-     6.67
+     "2026-03-19",
+     6.22
     ],
     [
-     "2026-08-27",
-     6.66
+     "2026-04-02",
+     6.46
     ],
     [
-     "2026-09-10",
-     6.76
+     "2026-04-16",
+     6.3
     ],
     [
-     "2026-09-24",
-     7.03
+     "2026-04-30",
+     6.3
     ],
     [
-     "2026-10-08",
-     7.4
+     "2026-05-14",
+     6.36
     ],
     [
-     "2026-10-22",
-     7.32
+     "2026-05-28",
+     6.53
     ],
     [
-     "2026-11-05",
-     7.18
+     "2026-06-11",
+     6.52
     ],
     [
-     "2026-11-19",
+     "2026-06-25",
+     6.49
+    ],
+    [
+     "2026-07-09",
+     6.49
+    ],
+    [
+     "2026-07-23",
+     6.58
+    ],
+    [
+     "2026-08-06",
+     6.69
+    ],
+    [
+     "2026-08-20",
+     6.65
+    ],
+    [
+     "2026-09-03",
+     6.71
+    ],
+    [
+     "2026-09-17",
+     6.95
+    ],
+    [
+     "2026-10-01",
      7.28
     ],
     [
-     "2026-12-03",
+     "2026-10-15",
+     7.4
+    ],
+    [
+     "2026-10-29",
+     7.24
+    ],
+    [
+     "2026-11-12",
+     7.11
+    ],
+    [
+     "2026-11-25",
      7.21
+    ],
+    [
+     "2026-12-10",
+     7.23
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
